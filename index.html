@@ -1383,7 +1383,7 @@ WEEKLY.forEach(w => {
   if (w.kind === "tx") { const g = d.tx.find(x => x[0] === (w.group || "Recent additions")); g ? g[1].push(w.text) : d.tx.push([w.group || "Recent additions", [w.text]]); if (fresh) NEW_TXT.add(w.text); }
   if (w.kind === "alt" && w.alt) { d.alt = (d.alt || []).concat(Object.assign({}, w.alt, {_new: fresh})); }
   if (w.kind === "ddx" && w.row) { d.ddx = (d.ddx || []).concat([w.row]); if (fresh) NEW_TXT.add(w.row[0]); }
-  if (w.ref) { d.refs.push(w.ref); if (fresh) NEW_TXT.add(w.ref[0]); }
+  if (w.ref && !d.refs.some(r => r[1] === w.ref[1])) { d.refs.push(w.ref); if (fresh) NEW_TXT.add(w.ref[0]); }
   if (fresh) NEW_IDS.add(d.id);
 });
 const NEWB = `<span class="newb">NEW</span>`;
