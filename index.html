@@ -238,6 +238,69 @@ body.found .foundnote{display:block}
 .band.b2{background:var(--amberbg);color:var(--amber)}
 .band.b3{background:var(--redbg);color:var(--red)}
 .calc .fx{font-size:12px;color:var(--muted);margin-top:8px}
+
+.launch,.routes,.actions,.selectors{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:14px 0 18px}
+.launch,.routes a,.out,.academy article a{color:#1766a3;font-weight:600}
+.launch,.routes a{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:10px 14px;font-size:14px;text-decoration:none}
+.launch{background:color-mix(in srgb,#1a988d 8%,var(--panel));border-color:color-mix(in srgb,#1a988d 32%,var(--line))}
+.launch span:last-child:not(.newb){margin-left:auto;font-weight:500}
+.routes a{font-size:13px;padding:6px 10px}
+.launch:hover,.routes a:hover,.modules a:hover,.answer:hover:not(:disabled){border-color:var(--accent)}
+.modules,.duo,.course{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0 20px}
+.modules a{border:1px solid var(--line);border-top:3px solid var(--theme);border-radius:14px;padding:18px;color:var(--muted);background:var(--panel);box-shadow:var(--shadow);font-size:14px;text-decoration:none}
+.modules b{display:block;font-family:var(--serif);font-size:19px;line-height:1.2;color:var(--ink);margin-bottom:8px}
+.modules b span{color:var(--theme);float:right}
+.duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+.duo.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.academy,.modules,.score,.card{overflow-wrap:anywhere}
+.academy .card{margin:12px 0;min-width:0}
+.academy .duo .card{margin:0}
+.academy .card h2,.academy .card h3{margin:8px 0}
+.academy .card h4,.academy small{font-size:12px;letter-spacing:.045em;margin:15px 0 4px;color:var(--muted);font-weight:650}
+.academy .card h4{text-transform:uppercase}
+.academy label{display:block;font-weight:600;font-size:14px;min-width:0;flex:1 1 210px}
+.academy select{display:block;width:100%;border:1px solid var(--line);font:inherit;color:var(--ink);background:var(--bg);padding:10px;border-radius:9px;margin:6px 0 10px;cursor:pointer}
+.academy details{margin:16px 0 6px;padding-top:10px;border-top:1px solid var(--line)}
+.academy summary{cursor:pointer;font-size:14px;font-weight:600;margin-bottom:6px}
+.cover{background:#123c40;color:#f5faf7;border-radius:20px;display:grid;grid-template-columns:1.6fr 1fr;align-items:center;padding:28px;gap:20px}
+.cover small{color:#a3e1d3;font-weight:700;letter-spacing:.14em}
+.cover h1{color:white;margin-top:12px;line-height:1.12}
+.cover a{color:#a3e1d3}
+.joint{display:block;width:100%;max-width:410px;margin:12px auto}
+.cover .joint{margin:0}
+.course{grid-template-columns:240px minmax(0,1fr);align-items:start}
+.steps,.answer{display:grid;gap:5px}
+.steps button,.answer{font:inherit;font-size:14px;text-align:left;cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:11px;background:var(--panel);color:var(--ink)}
+.steps small{margin-right:4px;color:inherit}
+.answer{width:100%;margin-top:8px}
+.answer:disabled{cursor:default}
+.steps button[aria-pressed=true],.actions button[aria-pressed=true]{color:white;background:#09695f;border-color:transparent}
+.academy .finding{border-left:4px solid #168475;background:var(--soft);padding:15px;margin:15px 0}
+.academy .check{display:flex;gap:12px;font-size:15px;font-weight:400;cursor:pointer}
+.check input{width:20px;height:20px;flex:none;accent-color:#09695f}
+#lesson,#urgent-match{scroll-margin:92px}
+#urgent-match:focus{outline:2px solid var(--red)}
+.score{flex-wrap:wrap}
+.calc input[aria-invalid=true]{outline:2px solid var(--red)}
+body.found .foundnote{background:var(--panel);color:var(--ink);font-size:16px;border-style:solid;padding:20px}
+@media(prefers-color-scheme:dark){.launch,.routes a,.out,.academy article a{color:#88cafd}}
+@media(max-width:1140px){.modules,.duo.three{grid-template-columns:repeat(2,minmax(0,1fr))}.topin{gap:7px}.toplinks a{padding:7px 5px}.search{min-width:0}}
+@media(max-width:720px){.modules,.cover,.course,.duo,.duo.three,.calcgrid{grid-template-columns:minmax(0,1fr)}.cover{padding:20px}.cover .joint{max-width:250px}.steps{grid-template-columns:1fr 1fr}.steps button{padding:7px;font-size:13px}.pills{position:static}.launch span:last-child:not(.newb){margin-left:0}.topin{padding:9px 10px}.search{flex:1;min-width:0}.results{position:fixed;top:62px;left:10px;right:10px;width:auto;max-height:65vh}.brand b{font-size:17px}.brand svg{width:22px}.ev{white-space:normal}.calc label{flex-wrap:wrap}}
+@media print{header.top,aside.side,.crumbs,.actions,.routes,.academy .check:not(:has(input:checked)),.reading{display:none!important}.layout{display:block}.check{break-inside:avoid}}
+
+.targetRow{background:var(--amberbg);outline:2px solid var(--amber);outline-offset:-2px}
+.pathway{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:10px;margin:14px 0}
+.pathway button{color:var(--ink);padding:10px;border-radius:14px;border:1px solid var(--line);font:inherit;background:var(--bg);cursor:pointer}
+.pathway b{display:block;font-family:var(--serif);font-size:20px}
+.pathway button[aria-pressed=true]{background:#116860;color:white}
+.pathway button[aria-pressed=true] small{color:inherit}
+@media(min-width:721px){.results{left:auto;min-width:320px}}
+@media(max-width:1000px){.altsw .lbl{display:none}}
+@media(max-width:480px){.steps{grid-template-columns:1fr 1fr}.steps button{overflow-wrap:anywhere}.stats{flex-wrap:wrap}.score{display:grid}.brand{gap:4px}}
+
+.companion{margin:12px 0;border-left:4px solid #08796b}
+.companion summary{cursor:pointer;font-weight:600}
+.phase{padding:6px 18px;border-left:3px solid #08796b}
 </style>
 </head>
 <body>
@@ -248,7 +311,7 @@ body.found .foundnote{display:block}
     <div><b>RheumAtlas</b><span>An interactive guide to rheumatology</span></div>
   </a>
   <nav class="toplinks">
-    <a href="#home" data-v="home">Areas</a>
+    <a href="#learn" data-v="learn">Learn</a>
     <a href="#symptoms" data-v="symptoms">Symptom finder</a>
     <a href="#labs" data-v="labs">Labs &amp; tests</a>
     <a href="#drugs" data-v="drugs">Drug guide</a>
@@ -257,7 +320,7 @@ body.found .foundnote{display:block}
     <a href="#about" data-v="about" class="opt">About</a>
     <a href="#saved" data-v="saved" class="savedlink" id="savedlink" title="Your saved conditions">★ Saved</a>
   </nav>
-  <button class="altsw" id="altsw" aria-pressed="true" title="Show or hide complementary and alternative treatments everywhere"><span class="knob"></span><span class="lbl">Complementary</span></button>
+  <button class="altsw" id="altsw" aria-label="Complementary care" aria-pressed="true" title="Show or hide complementary and alternative treatments everywhere"><span class="knob"></span><span class="lbl">Complementary</span></button>
   <div class="search">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="q" type="search" placeholder="Search conditions, symptoms, drugs…  (press /)" autocomplete="off" aria-label="Search">
@@ -267,7 +330,7 @@ body.found .foundnote{display:block}
 <div class="scrim" id="scrim"></div>
 <div class="layout">
   <aside class="side" id="side"></aside>
-  <main><div class="wrap" id="view"></div></main>
+  <main><div class="wrap" id="view"><p>Loading RheumAtlas… If the guides do not appear, reload this page with JavaScript enabled.</p></div></main>
 </div>
 <script>
 const pm = t => "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(t);
@@ -283,7 +346,7 @@ subs:[
 ov:"A chronic, systemic autoimmune inflammatory arthritis that typically attacks the small joints of the hands and feet symmetrically. Untreated, it causes cartilage loss and erosions. Early, aggressive treatment preserves joints, and most patients now reach remission or low disease activity.",
 sx:["Symmetric swelling and tenderness of the small joints (MCPs, PIPs, wrists) on both sides","Morning stiffness lasting more than an hour","Fatigue, low-grade fever, weight loss, feeling generally unwell","Later: deformities such as ulnar deviation, swan-neck or boutonnière patterns"],
 early:["Hand stiffness every morning that eases only after an hour or more","Swelling of the knuckles on both hands that comes and goes","Morning stiffness with fatigue in a person with a family history of autoimmune disease or smoking exposure"],
-red:["Fever with a hot, swollen joint (septic arthritis, especially on immunosuppression)","Chest pain or shortness of breath (pleuritis, interstitial lung disease)","Neck pain or new arm weakness or clumsiness (atlantoaxial subluxation)","Red painful eye (scleritis) or new skin ulcers or nerve symptoms (vasculitis)"],
+red:["A new hot, swollen joint, even without fever (septic arthritis, especially on immunosuppression)","Chest pain or shortness of breath (pleuritis, interstitial lung disease)","Neck pain or new arm weakness or clumsiness (atlantoaxial subluxation)","Red painful eye (scleritis) or new skin ulcers or nerve symptoms (vasculitis)"],
 dx:["Clinical pattern: symmetric small-joint synovitis, morning stiffness, duration of symptoms","Serology: rheumatoid factor and anti-citrullinated protein antibodies (ACPA/anti-CCP)","Inflammation markers: CRP and ESR; CBC and liver/kidney function before drugs","Imaging: hand and foot X-rays for erosions; ultrasound or MRI for early synovitis","Classification with the 2010 ACR/EULAR criteria; baseline hepatitis B/C and TB screening before biologics"],
 tx:[["Treat to target (remission or low disease activity)",["Methotrexate is usually the first disease-modifying drug (DMARD), often with a short glucocorticoid bridge","Reassess disease activity every 1–3 months and escalate if the target is not met","Add or switch to a biologic: TNF inhibitors, abatacept, IL-6 blockers (tocilizumab, sarilumab), or rituximab"]],["Targeted synthetic DMARDs",["JAK inhibitors (tofacitinib, baricitinib, upadacitinib) are oral options; they carry boxed warnings for serious infection, malignancy, thrombosis and major cardiovascular events","Leflunomide or sulfasalazine as alternatives or additions"]],["Remission",["The EULAR 2025 update advises against stopping DMARDs entirely, even in sustained remission, because flares can follow"]],["Supportive care",["NSAIDs for symptoms, only short term where possible; physical and occupational therapy; splints for flares","Vaccinations before immunosuppression; smoking cessation; cardiovascular risk reduction"]]],
 upd:["Mar 2026: EULAR published its 2025 update of the RA management recommendations (Ann Rheum Dis 2026), advising that DMARDs not be discontinued even in sustained remission."],
@@ -450,11 +513,11 @@ refs:[["Eastell R, et al. Pharmacological management of osteoporosis in postmeno
 ]},
 {id:"chronic-pain", name:"Chronic widespread pain", diseases:[
 {id:"fibromyalgia", name:"Fibromyalgia", aka:"Chronic widespread pain syndrome",
-ov:"A chronic pain disorder with widespread pain, fatigue, unrefreshing sleep, and cognitive complaints ('fibro fog'). It is a diagnosis of exclusion and central sensitization is thought to play a key role. Good outcomes come from exercise, education, and a few targeted medications.",
+ov:"A chronic pain disorder with widespread pain, fatigue, unrefreshing sleep, and cognitive complaints ('fibro fog'). It can be diagnosed from a typical pattern of symptoms and can coexist with rheumatoid arthritis or lupus. Changes in how the nervous system processes pain may contribute. Good outcomes come from exercise, education, and a few targeted medications.",
 sx:["Widespread pain present for at least 3 months, on both sides and above and below the waist","Fatigue, poor sleep, morning stiffness","Cognitive complaints, headaches, irritable bowel symptoms, mood symptoms"],
 early:["Pain spreading across the body with unrefreshing sleep in a middle-aged woman","Symptoms that have persisted for months without inflammation on tests"],
 red:["Swollen joints, rash, fever, weight loss, or neurologic deficits (these indicate other diseases — evaluate before assuming fibromyalgia)"],
-dx:["Clinical diagnosis: 2016 ACR criteria based on widespread pain index and symptom severity scale","Exclude rheumatic, endocrine, and neurologic diseases with blood tests and examination as needed"],
+dx:["Clinical diagnosis: 2016 ACR criteria based on widespread pain index and symptom severity scale","Check for additional causes suggested by the history and examination. Use targeted testing when indicated."],
 tx:[["Non-drug (first line)",["Regular aerobic exercise and strengthening; graded activity","Cognitive behavioural therapy, education, and sleep hygiene"]],["Medications",["Duloxetine or milnacipran (SNRIs) and pregabalin for pain","Amitriptyline or cyclobenzaprine for sleep; avoid long-term opioids and benzodiazepines"]]],
 tags:["widespread pain","fatigue","sleep","brain fog","headache"],
 refs:[["Macfarlane GJ, et al. EULAR revised recommendations for the management of fibromyalgia. Ann Rheum Dis. 2017",pm("EULAR revised recommendations for the management of fibromyalgia")],["Wolfe F, et al. 2016 revisions to the 2010/2011 fibromyalgia diagnostic criteria. Semin Arthritis Rheum. 2016",pm("2016 revisions to the 2010/2011 fibromyalgia diagnostic criteria")]]}
@@ -485,7 +548,7 @@ refs:[["Schmitt SK. Reactive Arthritis. Infect Dis Clin North Am. 2017",pm("Schm
 ov:"Inflammatory arthritis that occurs in people with Crohn's disease or ulcerative colitis. Peripheral arthritis can follow bowel activity (type 1, few large joints) or run independently (type 2, many small joints). Axial disease behaves like axial spondyloarthritis. Treatment must suit both gut and joints.",
 sx:["Type 1: brief, asymmetric attacks in a few large joints during bowel flares","Type 2: persistent small-joint polyarthritis independent of bowel activity","Inflammatory back pain and sacroiliitis","Associated erythema nodosum, pyoderma gangrenosum, uveitis"],
 early:["Joint pain or back pain in a person with IBD, or chronic diarrhea with weight loss in a person with spondyloarthritis"],
-red:["Fever with a hot joint, particularly on immunosuppression","Painful red eye with blurred vision"],
+red:["A new hot joint, even without fever, particularly on immunosuppression","Painful red eye with blurred vision"],
 dx:["Clinical pattern with confirmed IBD (colonoscopy, fecal calprotectin)","Sacroiliac MRI for axial symptoms; joint aspiration when infection is possible"],
 ddx:[["Drug-induced arthralgia","Joint pain on IBD therapy","Paradoxical reactions to TNF inhibitors or vedolizumab-associated arthralgia; timing with drug start"],["Reactive arthritis","Arthritis after gut symptoms","Infectious diarrhea rather than chronic IBD; self-limited"],["Osteonecrosis","Hip or knee pain in a steroid-treated patient","MRI shows necrosis; mechanical pain"]],
 tx:[["Choosing therapy",["Treat the bowel disease; peripheral type 1 arthritis often settles with IBD control","Short NSAID courses only — regular NSAIDs can flare IBD","Sulfasalazine for peripheral arthritis","Monoclonal TNF inhibitors (infliximab, adalimumab, certolizumab) treat gut and joints; etanercept does not treat IBD","JAK inhibitors (upadacitinib, tofacitinib) cover both","IL-12/23 or IL-23 inhibitors help bowel and peripheral joints but not axial disease; avoid IL-17 inhibitors, which can worsen IBD"]]],
@@ -498,7 +561,7 @@ ADD("crystal", "crystal-group", "", [
 ov:"Basic calcium phosphate (mainly hydroxyapatite) crystals deposit in tendons, especially the rotator cuff. Deposits are often silent but can cause sudden, severe pain as they are resorbed. In older adults, a destructive form (Milwaukee shoulder) causes large, blood-tinged shoulder effusions.",
 sx:["Sudden severe shoulder pain, often at night, with limited movement","Chronic aching with impingement-type pain","Milwaukee shoulder: large painless or mildly painful effusion with joint destruction"],
 early:["Recurrent shoulder pain with calcification on X-ray"],
-red:["Fever with a hot joint — exclude infection"],
+red:["A new hot joint, even without fever — exclude infection"],
 dx:["X-ray or ultrasound shows tendon calcification","Joint fluid in Milwaukee shoulder is non-inflammatory; crystals need special stains (alizarin red)"],
 ddx:[["Rotator cuff tear or tendinopathy","Shoulder pain with movement","No calcification; tear on ultrasound or MRI"],["Septic arthritis","Acute painful joint","Fever, inflammatory fluid, positive culture"],["Adhesive capsulitis","Shoulder pain and stiffness","Global loss of passive motion; no calcium deposit"]],
 tx:[["Treatment",["NSAIDs, ice, and rest during acute attacks","Subacromial glucocorticoid injection","Ultrasound-guided barbotage (needle lavage) or extracorporeal shock-wave therapy for persistent deposits","Arthroscopic removal for refractory cases; shoulder replacement in destructive arthropathy"]]],
@@ -909,7 +972,7 @@ const addRef = (id, ...r) => { FIND(id).refs.push(...r); };
 addTx("ra", "Targeted synthetic DMARDs", []);
 addTx("ra", "Lung involvement", ["RA-associated ILD: mycophenolate, azathioprine, or rituximab are conditionally recommended first-line (2023 ACR/CHEST); nintedanib or pirfenidone for progressive fibrosis","Screen with PFTs and HRCT when risk factors or symptoms are present"]);
 addTx("ra", "Device therapy", ["SetPoint System: an implanted vagus nerve stimulator (about 1 minute of stimulation daily), FDA-approved July 2025 for adults with moderate-to-severe RA and an inadequate response or intolerance to biologic or targeted synthetic DMARDs (RESET-RA trial)"]);
-addTx("ra", "Investigational: regulatory T-cell (Treg) therapies", ["Regulatory T cells (FOXP3+ 'peacekeeper' cells, the subject of the 2025 Nobel Prize in Medicine to Sakaguchi, Brunkow and Ramsdell) keep the immune system from attacking the body; in RA they are fewer or work poorly in the inflamed joint","SBT-77-7101 (Sonoma Biotherapeutics, co-founded by Ramsdell): the patient's own Tregs fitted with a CAR that targets citrullinated proteins in inflamed synovium; it aims to calm inflammation rather than kill cells and needs no conditioning chemotherapy","Phase 1 REGULATE-RA interim data (ACR 2025, 6 refractory patients): no dose-limiting toxicity, cytokine release syndrome or neurotoxicity; 4 of 6 had at least a 50% drop in swollen and tender joints by week 4, and post-infusion biopsies in the higher-dose group showed less synovial inflammation","Low-dose IL-2 expands the body's own Tregs: a randomized trial with methotrexate gave ACR20 responses of 71% vs 44% on placebo at week 12, and studies in difficult-to-treat RA show low Treg counts that rise with treatment; still investigational outside China","A 2026 single-cell study found dysfunctional Tregs in RA synovium, driven by fibroblast-activated cortisol, which helps explain why Tregs fail locally in the joint","None of these is FDA-approved; access is through clinical trials only"]);
+addTx("ra", "Investigational: regulatory T-cell (Treg) therapies", ["Regulatory T cells (FOXP3+ 'peacekeeper' cells, the subject of the 2025 Nobel Prize in Medicine to Sakaguchi, Brunkow and Ramsdell) keep the immune system from attacking the body; in RA they are fewer or work poorly in the inflamed joint","SBT-77-7101 (Sonoma Biotherapeutics, co-founded by Ramsdell): the patient's own Tregs fitted with a CAR that targets citrullinated proteins in inflamed synovium; it aims to calm inflammation rather than kill cells and needs no conditioning chemotherapy","Phase 1 REGULATE-RA interim data (ACR 2025, 6 refractory patients): no dose-limiting toxicity, cytokine release syndrome or neurotoxicity; 4 of 6 had at least a 50% drop in swollen and tender joints by week 4, and post-infusion biopsies in the higher-dose group showed less synovial inflammation","Low-dose IL-2 expands the body's own Tregs: a small phase 2 per-protocol analysis found ACR20 responses of 70.6% vs 43.5% with placebo added to methotrexate at week 12. That single comparison was inconclusive (p = 0.081), although the difference across visits was significant (p = 0.014). Investigational for RA in the US.","A 2026 single-cell study found dysfunctional Tregs in RA synovium, driven by fibroblast-activated cortisol, which helps explain why Tregs fail locally in the joint","None of these is FDA-approved; access is through clinical trials only"]);
 addTx("ra", "Clinical trial: REGULATE-RA (NCT06201416)", ["Who may qualify: ages 18–70, adult-onset moderate-to-severe RA, inadequate response to or intolerance of available RA drugs, BMI under 35; excludes active or recurrent infection, recent major surgery, and uncontrolled heart, lung, kidney or liver disease","US sites listed as recruiting (Dec 2026): Mayo Clinic (Scottsdale, AZ), University of Colorado (Aurora, CO), Northwestern University (Chicago, IL), Tufts University and Brigham and Women's Hospital (Boston, MA); Stanford not yet recruiting; UCSF and University of Minnesota also listed","To enroll: call the study coordinator at a site (contacts on the Arthritis Foundation trial finder or ClinicalTrials.gov), ask whether they are still enrolling, and have your rheumatologist send records listing each biologic or JAK inhibitor tried and why it was stopped","Site status on listings often lags; this is a small dose-escalation study and may fill quickly"]);
 addUpd("ra", "Oct 2025: First-in-human CAR-Treg therapy (SBT-77-7101) showed early safety and joint improvement in refractory RA in the phase 1 REGULATE-RA trial (ACR Convergence 2025).");
 addRef("ra", ["Sonoma Biotherapeutics: Positive interim data from phase 1 REGULATE-RA study of SBT-77-7101 (Oct 2025)","https://www.businesswire.com/news/home/20251029046316/en/Sonoma-Biotherapeutics-Announces-Positive-Interim-Safety-and-Efficacy-Data-from-Phase-1-REGULATE-RA-Study-of-SBT-77-7101-in-Refractory-Rheumatoid-Arthritis"], ["ACR Convergence 2025: A Phase 1 Study of Autologous CAR-Treg Cells in Refractory Rheumatoid Arthritis (late-breaking abstract)","https://acrabstracts.org/?p=46410"], ["Arthritis Foundation trial finder: REGULATE-RA (NCT06201416) sites and contacts","https://trials.arthritis.org/trials/NCT06201416"], ["ClinicalTrials.gov: NCT06201416","https://clinicaltrials.gov/study/NCT06201416"], ["Zhang X, et al. Low-dose IL-2 with methotrexate in active RA: randomized, double-blind, placebo-controlled phase 2 trial. Signal Transduct Target Ther. 2022","https://pmc.ncbi.nlm.nih.gov/articles/PMC8898945"], ["Yan H, et al. Circulating Treg cells are reduced in difficult-to-treat RA and ameliorated by low-dose IL-2. Front Immunol. 2025","https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11839615/"], ["Koh B, et al. Functional and dysfunctional T regulatory cell states in human tissues in RA and other autoimmune arthritic diseases. 2026","https://www.ndorms.ox.ac.uk/publications/publication_modal/2435784"]);
@@ -993,7 +1056,7 @@ const LABS = [
 ["Nailfold capillaroscopy","Distinguishes primary from secondary Raynaud","Dilated or lost capillaries suggest SSc or dermatomyositis"]]}
 ];
 
-const SCREEN = ["Tuberculosis screening (interferon-gamma release assay or skin test) before biologics and JAK inhibitors","Hepatitis B (surface antigen, core antibody) and hepatitis C — especially before rituximab, which carries a boxed warning for hepatitis B reactivation","HIV test; CBC, liver and kidney function; lipids before IL-6 blockers and JAK inhibitors","Pregnancy test and contraception plan for teratogenic drugs","Vaccination review (see below) and baseline eye exam before hydroxychloroquine"];
+const SCREEN = ["Tuberculosis screening (interferon-gamma release assay or skin test) before biologics and JAK inhibitors","Hepatitis B (surface antigen, core antibody) and hepatitis C — especially before rituximab, which carries a boxed warning for hepatitis B reactivation","HIV test; CBC, liver and kidney function; lipids before IL-6 blockers and JAK inhibitors","Pregnancy test and contraception plan for teratogenic drugs","Vaccination review (see Drug guide) and baseline eye exam before hydroxychloroquine"];
 
 // ===== Reference: Drug guide =====
 const DRUGS = [
@@ -1003,7 +1066,7 @@ const DRUGS = [
 ["Colchicine","Gout attacks and prophylaxis, FMF, pericarditis, Behçet's","Diarrhea; dose-reduce in kidney disease; dangerous interactions with clarithromycin and some statins/azoles"]]},
 {g:"Conventional synthetic DMARDs", rows:[
 ["Methotrexate","RA, PsA, JIA, myositis, vasculitis maintenance","Once WEEKLY dosing — daily dosing errors can be fatal. Folic acid; CBC, liver tests, creatinine regularly; limit alcohol; stop 1–3 months before conception; rare pneumonitis"],
-["Hydroxychloroquine","Lupus (all patients), RA, Sjögren's, APS","Retinal toxicity: baseline eye exam, annual screening after 5 years; keep dose at or below 5 mg/kg actual body weight daily; safe in pregnancy"],
+["Hydroxychloroquine","Lupus (all patients), RA, Sjögren's, APS","Retinal toxicity: baseline eye exam, annual retinal screening (may be deferred during the first 5 years in low-risk patients); keep dose at or below 5 mg/kg actual body weight daily; safe in pregnancy"],
 ["Sulfasalazine","RA, peripheral spondyloarthritis, enteropathic arthritis","Rash, GI upset, low blood counts, liver tests; orange urine; compatible with pregnancy"],
 ["Leflunomide","RA, PsA","Teratogenic — washout with cholestyramine before pregnancy; liver tests, blood pressure"],
 ["Azathioprine","Lupus, vasculitis maintenance, myositis","Check TPMT/NUDT15 first; blood counts and liver tests; avoid allopurinol/febuxostat combination; compatible with pregnancy"],
@@ -1042,7 +1105,7 @@ const PREG = [
 ["Limited data — discuss with a specialist","JAK inhibitors, IL-17, IL-23, IL-6, anifrolumab, belimumab, abatacept, and other newer agents"],
 ["Antibody-specific planning","Anti-Ro/SSA: fetal heart monitoring; antiphospholipid antibodies: aspirin ± heparin; active lupus nephritis: delay pregnancy until quiet for at least 6 months"]];
 
-const VACC = ["Give inactivated vaccines (influenza, pneumococcal, COVID-19, hepatitis B) to all patients on immunosuppression; ideally before starting treatment","Recombinant zoster vaccine (Shingrix) for immunosuppressed adults, especially before JAK inhibitors","Avoid live vaccines (MMR, varicella, yellow fever, live nasal flu) on biologics, JAK inhibitors, or high-dose immunosuppression","Time vaccines before anti-CD20 therapy or at least several months after, because responses are blunted","Infants exposed to biologics in late pregnancy should avoid live vaccines (e.g., rotavirus) for the first 6 months unless drug levels are known to be undetectable"];
+const VACC = ["Review non-live vaccines (influenza, pneumococcal, COVID-19, hepatitis B) according to age, risk and local guidance; ideally before starting treatment","Recombinant zoster vaccine (Shingrix) for immunosuppressed adults, especially before JAK inhibitors","Avoid live vaccines (MMR, varicella, yellow fever, live nasal flu) on biologics, JAK inhibitors, or high-dose immunosuppression","Review timing before anti-CD20 therapy. ACR advises giving seasonal flu vaccine on schedule even on rituximab. Other non-live vaccines may need different timing to improve response.","Discuss infant vaccination with the pediatrician before birth. After second- or third-trimester exposure, ACR conditionally supports early rotavirus vaccination for TNF inhibitors and advises delay for rituximab. US CDC requires the first dose before 15 weeks, so delay may rule it out. Review the specific drug, timing and local guidance early."];
 
 // ===== Emerging therapies =====
 const EMERGING = [
@@ -1054,7 +1117,7 @@ const EMERGING = [
 "No CAR-T product is FDA-approved for a rheumatic disease as of November 2026"]},
 {t:"Other B-cell and plasma-cell strategies", c:"#0c8599", items:[
 "Bispecific T-cell engagers (CD19 or BCMA targeted) are being studied as off-the-shelf alternatives to CAR-T",
-"Ianalumab (BAFF-R antibody) for Sjögren's is under regulatory review after positive phase 3 trials",
+"The US FDA approved ianalumab (Khondaya) for adults with severe Sjögren’s disease on December 15, 2026. See the Sjögren’s chapter for precautions.",
 "FcRn blockers (nipocalimab, efgartigimod) lower circulating IgG and are in trials for Sjögren's, myositis, and other antibody-driven diseases",
 "CD40L blockade (dazodalibep) and BDCA2 targeting (litifilimab) are in late-stage trials for Sjögren's and lupus"]},
 {t:"Regulatory T-cell (Treg) therapies", c:"#b8860b", items:[
@@ -1365,13 +1428,471 @@ const WEEKLY = [
 ];
 /* ===== WEEKLY-UPDATES-END ===== */
 // ===== App =====
+</script>
+
+<script>
+// Citation registry shared by the chapters, evidence cards and visual guides.
+const SOURCES = {
+ "pal": [
+  "Palindromic Rheumatism Symptoms & Flare Tracking | Arthritis UK",
+  "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/palindromic-rheumatism/"
+ ],
+ "uctd": [
+  "Undifferentiated Connective Tissue Disease | HSS Rheumatology",
+  "https://www.hss.edu/health-library/conditions-and-treatments/list/undifferentiated-connective-tissue-disease"
+ ],
+ "early": [
+  "Abatacept in individuals at high risk of rheumatoid arthritis (APIPPRA): a randomised, double-blind, multicentre, parallel, placebo-controlled, phase 2b clinical trial.",
+  "https://pubmed.ncbi.nlm.nih.gov/38364839/"
+ ],
+ "sero": [
+  "Understanding Seronegative RA | Arthritis Foundation",
+  "https://www.arthritis.org/diseases/more-about/what-type-of-ra-do-you-have"
+ ],
+ "dtra": [
+  "EULAR points to consider for the management of difficult-to-treat rheumatoid arthritis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8761998/"
+ ],
+ "ln": [
+  "New ACR Guideline Summary: Lupus Nephritis | American College of Rheumatology",
+  "https://rheumatology.org/press-releases/new-acr-guideline-summary-provides-guidance-to-screen-treat-and-manage-lupus-nephritis"
+ ],
+ "ild": [
+  "New ACR Guideline Summaries: Screen, Monitor and Treat ILD | American College of Rheumatology",
+  "https://rheumatology.org/press-releases/acr-introduces-new-guidelines-to-screen-monitor-and-treat-interstitial-lung-disease-in-patients-with-rheumatic-conditions"
+ ],
+ "csle": [
+  "Pediatric Lupus | Children's Hospital of Philadelphia",
+  "https://www.chop.edu/conditions-diseases/pediatric-lupus"
+ ],
+ "jdm": [
+  "Dermatomyositis (Juvenile) | American College of Rheumatology",
+  "https://rheumatology.org/patients/dermatomyositis-juvenile"
+ ],
+ "poly": [
+  "Classification and management of adult inflammatory myopathies",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11646336/"
+ ],
+ "dil": [
+  "Drug-induced lupus erythematosus",
+  "https://dermnetnz.org/topics/drug-induced-lupus-erythematosus"
+ ],
+ "morph": [
+  "Morphoea (localised scleroderma, morphea)",
+  "https://dermnetnz.org/topics/morphoea"
+ ],
+ "sapho": [
+  "SAPHO syndrome",
+  "https://dermnetnz.org/topics/sapho-syndrome"
+ ],
+ "cno": [
+  "Chronic Recurrent Multifocal Osteomyelitis (CRMO) | American College of Rheumatology",
+  "https://rheumatology.org/patients/chronic-recurrent-multifocal-osteomyelitis-crmo"
+ ],
+ "traps": [
+  "Tumor Necrosis Factor Receptor Associated Periodic Syndrome (TRAPS) (Juvenile) | American College of Rheumatology",
+  "https://rheumatology.org/patients/tumor-necrosis-factor-receptor-associated-periodic-syndrome-traps-juvenile"
+ ],
+ "mkd": [
+  "Hyperimmunoglobulin D Syndrome (HIDS) / Mevalonate Kinase Deficiency (MKD) (Juvenile) | American College of Rheumatology",
+  "https://rheumatology.org/patients/hyperimmunoglobulin-d-syndrome-hids-mevalonate-kinase-deficiency-mkd-juvenile"
+ ],
+ "rs3pe": [
+  "Remitting seronegative symmetrical synovitis with pitting oedema",
+  "https://dermnetnz.org/topics/remitting-seronegative-symmetrical-synovitis-with-pitting-oedema"
+ ],
+ "iron2": [
+  "Unusual presentation of hemochromatosis as isolated metacarpophalangeal joint osteoarthritis: a case report - PMC",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3153628/"
+ ],
+ "giop": [
+  "Press Release: Updated GIOP Recommendations | American College of Rheumatology",
+  "https://rheumatology.org/press-releases/updated-guideline-introduces-recommendations-for-prevention-and-treatment-of-glucocorticoid-induced-osteoporosis"
+ ],
+ "immune": [
+  "Immunometabolism in rheumatoid arthritis: mechanisms, biomarkers, and the path to precision medicine",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13002828/"
+ ],
+ "bcell": [
+  "B Cells in Rheumatoid Arthritis：Pathogenic Mechanisms and Treatment Prospects",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8505880/"
+ ],
+ "cart": [
+  "CD19 CAR T-Cell Therapy in Autoimmune Disease - A Case Series with Follow-up.",
+  "https://pubmed.ncbi.nlm.nih.gov/38381673/"
+ ],
+ "treg": [
+  "A Phase 1 Study of Autologous CAR-Treg Cells in Refractory Rheumatoid Arthritis: Interim Report of Safety and Efficacy - ACR Meeting Abstracts",
+  "https://acrabstracts.org/abstract/a-phase-1-study-of-autologous-car-treg-cells-in-refractory-rheumatoid-arthritis-interim-report-of-safety-and-efficacy/"
+ ],
+ "vagus": [
+  "Premarket Approval (PMA)",
+  "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240039"
+ ],
+ "bis": [
+  "Bispecific T cell engager therapy for refractory rheumatoid arthritis.",
+  "https://pubmed.ncbi.nlm.nih.gov/38671240/"
+ ],
+ "living": [
+  "Managing Your Rheumatic Disease | American College of Rheumatology",
+  "https://rheumatology.org/I-Am-A/Patient-Caregiver/Diseases-Conditions/Living-Well-with-Rheumatic-Disease/Managing-Your-Rheumatic-Disease"
+ ],
+ "rarev": [
+  "New Druggable Targets for Rheumatoid Arthritis Based on Insights From Synovial Biology",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8899708/"
+ ],
+ "epig": [
+  "Epigenetic Regulation in the Pathogenesis of Rheumatoid Arthritis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8989414/"
+ ],
+ "tol": [
+  "B Lymphocytes: Development, Tolerance, and Their Role in Autoimmunity—Focus on Systemic Lupus Erythematosus",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3804284/"
+ ],
+ "inj": [
+  "Septic arthritis - NHS",
+  "https://www.nhs.uk/conditions/septic-arthritis/"
+ ],
+ "gca2": [
+  "Temporal arteritis - NHS",
+  "https://www.nhs.uk/conditions/temporal-arteritis/"
+ ],
+ "ssc2": [
+  "Update in Hyperferritinemic Syndromes: Recognition and Management - A Scoping Review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11878877/"
+ ],
+ "fotoRA": [
+  "Image:Rheumatoid Nodule (Hand)-MSD Manual Consumer Version",
+  "https://www.msdmanuals.com/home/multimedia/image/rheumatoid-nodule-hand"
+ ],
+ "fotoPs": [
+  "Nail psoriasis images",
+  "https://dermnetnz.org/topics/nail-psoriasis-images"
+ ],
+ "fotoDM": [
+  "Adult-onset dermatomyositis",
+  "https://dermnetnz.org/topics/adult-onset-dermatomyositis"
+ ],
+ "fotoLE": [
+  "Lupus erythematosus images",
+  "https://dermnetnz.org/topics/cutaneous-lupus-erythematosus-images"
+ ],
+ "fotoRay": [
+  "Raynaud phenomenon image",
+  "https://dermnetnz.org/imagedetail/9341-raynaud-phenomenon"
+ ],
+ "fotoSSC": [
+  "Nail fold capillaries in systemic sclerosis image",
+  "https://dermnetnz.org/imagedetail/16242-nail-fold-capillaries-in-systemic-sclerosis"
+ ],
+ "fotoV": [
+  "Small vessel vasculitis image",
+  "https://dermnetnz.org/imagedetail/4451-small-vessel-vasculitis"
+ ],
+ "fotoG": [
+  "Gouty tophi images",
+  "https://dermnetnz.org/topics/gouty-tophi-images"
+ ],
+ "xray": [
+  "The Radiology Assistant : Arthritis",
+  "https://radiologyassistant.nl/musculoskeletal/arthritis/fractures-video-lesson"
+ ],
+ "us": [
+  "Musculoskeletal ultrasonography in rheumatic diseases",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10760546/"
+ ],
+ "mri": [
+  "Imaging of sacroiliitis: Current status, limitations and pitfalls - PMC",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6414763/"
+ ],
+ "ct": [
+  "The Radiology Assistant : HRCT – Patterns of pulmonary fibrosis in ILD",
+  "https://radiologyassistant.nl/chest/hrct/fibrosis-of-the-lung-on-hrct-imaging"
+ ],
+ "crys": [
+  "An objective diagnosis of gout and calcium pyrophosphate deposition disease with machine learning of Raman spectra acquired in a point-of-care setting",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11962871/"
+ ],
+ "nail": [
+  "Advances in nailfold capillaroscopic analysis in systemic sclerosis - PMC",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8892861/"
+ ],
+ "vacc": [
+  "2022 American College of Rheumatology Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12320478/"
+ ],
+ "hcq": [
+  "Special AAO Report: Recommendations on Screening for Hydroxychloroquine Retinopathy (2025 Revision).",
+  "https://pubmed.ncbi.nlm.nih.gov/41232611/"
+ ],
+ "toler": [
+  "Citrullinated peptide dendritic cell immunotherapy in HLA risk genotype-positive rheumatoid arthritis patients.",
+  "https://pubmed.ncbi.nlm.nih.gov/26041704/"
+ ],
+ "fcrn": [
+  "Nipocalimab, an anti-FcRn monoclonal antibody, in participants with moderate to severe active rheumatoid arthritis and inadequate response or intolerance to anti-TNF therapy: results from the phase 2a IRIS-RA study.",
+  "https://pubmed.ncbi.nlm.nih.gov/38942592/"
+ ],
+ "trial": [
+  "Targeting CD38 with Daratumumab in Refractory Systemic Lupus Erythematosus.",
+  "https://pubmed.ncbi.nlm.nih.gov/32937047/"
+ ],
+ "drugs2": [
+  "Understanding Rheumatic Disease Treatments | American College of Rheumatology",
+  "https://rheumatology.org/patient-blog/understanding-rheumatic-disease-treatments-conventional-dmards-vs-biologic-medications"
+ ],
+ "nice": [
+  "NICE • When to refer for suspected RA",
+  "https://www.nice.org.uk/guidance/ng100/chapter/recommendations"
+ ],
+ "cdc": [
+  "CDC • Rotavirus age limits",
+  "https://www.cdc.gov/rotavirus/hcp/vaccine-considerations/"
+ ],
+ "fda": [
+  "FDA • Severe Sjögren’s disease, December 2026",
+  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
+ ],
+ "fm": [
+  "RCP • Diagnosis of fibromyalgia",
+  "https://www.rcp.ac.uk/resources/the-diagnosis-of-fibromyalgia-syndrome"
+ ],
+ "sanjo": [
+  "SANJO • Septic arthritis guideline",
+  "https://jbji.copernicus.org/articles/8/29/2023/index.html"
+ ],
+ "il2": [
+  "Low-dose IL-2 trial in RA",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8898945/"
+ ]
+};
+
+const citations = keys=>keys.split(" ").map(k=>SOURCES[k]);
+addRef("ra", SOURCES.nice,SOURCES.early);
+addRef("fibromyalgia", SOURCES.fm);
+addRef("septic", SOURCES.sanjo);
+addRef("sjogren", SOURCES.fda);
+addRef("sle", SOURCES.ln);
+FIND("ra").early.push("Persistent swelling of the small joints of the hands or feet, or more than one joint, warrants urgent specialist referral for suspected synovitis even with negative RF or anti-CCP and normal inflammatory markers. Do not wait for test results to refer.");
+FIND("sle").dx.push("Without known kidney disease, check urine protein at least every 6–12 months and during flares elsewhere in the body (ACR). Known nephritis needs closer monitoring.");
+DRUGS.find(g=>g.g==="Biologic DMARDs").rows.push(["Ianalumab (Khondaya) · BAFF receptor","Adults with severe Sjögren’s disease (US)","Review infections, hepatitis B and vaccination timing with the care team. Monitor reactions and neutrophil counts."]);
+const chapters = [];
+// Each topic gets its own stable route, presentation, warning, investigation and comparison.
+function chapter(area,id,name,aka,tags,ov,sx,early,red,dx,tx,contrast,refs=id) {
+ const d={id,name,aka,tags:tags.split("|"),ov,sx:sx.split("|"),early:[early],red:[red],dx:dx.split("|"),tx:[["Care and follow-up",tx.split("|")]],ddx:contrast.map(row=>row.split("|")),refs:citations(refs),chapter:true};
+ chapters.push(d);
+ ADD(area,"focus-"+area,"Focused guides", [d]);
+}
+chapter("arthritis","pal","Palindromic rheumatism","PR · recurrent attacks","hand pain|joint swelling|joint pain",
+"Short attacks of swelling and pain come and go. Joints often feel completely normal between attacks. Some people later develop rheumatoid arthritis, while others continue to have isolated attacks.",
+"Sudden pain, warmth and swelling, often in a hand or wrist|One or a few joints at a time, sometimes with swelling around the joint",
+"Flares lasting hours to days with a clear return to normal are a useful clue. Photograph swelling and record the start and end times.",
+"A newly hot, painful joint needs immediate assessment for infection, even if past attacks resolved.",
+"An examination during a flare helps. Blood tests for rheumatoid factor and anti-CCP help assess future risk but cannot predict an individual outcome.|Fluid analysis may be needed to check for crystals or infection.",
+"Discuss a flare plan with your clinician. Hydroxychloroquine may be offered for frequent attacks.|Arrange reassessment if swelling stops clearing between attacks.",
+["Rheumatoid arthritis|Swollen knuckles|Swelling becomes persistent rather than fully resolving.","Gout|Abrupt attacks|Urate crystals in joint fluid support gout."]);
+chapter("arthritis","early","Early and preclinical RA","At-risk arthralgia · pre-RA","hand pain|morning stiffness|joint swelling",
+"Immune changes can precede visible joint swelling. A positive antibody test indicates risk in context. Many people with a risk marker never develop rheumatoid arthritis.",
+"At-risk phase may be symptom free|Tender knuckles, morning stiffness or difficulty making a fist",
+"Persistent soft swelling suggests a shift from joint pain to inflammatory arthritis.",
+"A suddenly hot swollen joint requires immediate assessment. Persistent swelling of several joints or small hand or foot joints warrants urgent referral.",
+"Check for joint lining inflammation on examination. Ultrasound may clarify an uncertain finding.|RF, anti-CCP and inflammation tests support assessment. Normal results cannot rule out RA.",
+"Arrange follow-up for evolving symptoms and discuss smoking cessation. Prevention drugs remain a research question for people without arthritis.|Once RA is diagnosed, discuss early disease-modifying treatment and a target for disease control.",
+["Palindromic rheumatism|Intermittent pain|Discrete attacks with full recovery.","Osteoarthritis|Hand stiffness|Bony enlargement and pain with use are common."],"nice early sero");
+chapter("arthritis","sero","Seronegative rheumatoid arthritis","RF negative · anti-CCP negative RA","morning stiffness|hand pain|joint swelling|symmetric",
+"Rheumatoid arthritis can occur when blood tests for rheumatoid factor and anti-CCP are both negative. The pattern over time and an examination are particularly important.",
+"Soft swelling of wrists, knuckles or feet|Morning stiffness and reduced grip",
+"Symptoms lasting weeks despite reassuring blood tests deserve another examination.",
+"A new hot joint needs immediate assessment. Persistent small-joint swelling warrants urgent specialist referral.",
+"Confirm synovitis and check for alternative causes. Ultrasound or MRI can help in uncertain cases.|Look for psoriasis, nail changes, tendon pain and preceding infections. Revisit the diagnosis as the pattern evolves.",
+"Treatment of confirmed active disease follows RA principles. Agree on a treatment target and reassess joint swelling, function and side effects.",
+["Psoriatic arthritis|Swollen fingers|Nail pitting, a swollen whole digit or psoriasis may appear later.","Osteoarthritis|Pain with daily tasks|Hard bony enlargement differs from soft inflamed joint lining."],"sero nice");
+chapter("arthritis","dtra","Difficult-to-treat RA","Persistent symptoms · refractory rheumatoid arthritis","joint pain|fatigue|morning stiffness",
+"Pain can persist even after several treatments. The first question is how much inflammation is still active. Joint damage, pain sensitivity and other health problems can also limit function.",
+"Continuing swollen joints or repeated flares|Ongoing pain, fatigue or difficulty with everyday tasks",
+"Notice whether pain, swelling and blood test trends change together.",
+"Fever or rapidly worsening symptoms on immune treatment warrant urgent evaluation for infection.",
+"EULAR’s definition includes failure of multiple drug mechanisms, ongoing disease burden and management difficulty.|Review the original diagnosis, treatment access and actual medication use without blame. Consider ultrasound if inflammation is uncertain.",
+"Discuss changing drug mechanism if inflammation persists. Address sleep, movement, mood, pain management and work adaptations alongside medical care.",
+["Fibromyalgia|Pain and fatigue|May coexist with RA and increase tenderness even when swelling is controlled.","Osteoarthritis|Persistent pain|Structural damage and pain with loading may dominate."]);
+chapter("autoimmune","uctd","Undifferentiated connective tissue disease","UCTD","Raynaud|joint pain|dry eyes|rash|fatigue",
+"Symptoms and blood tests suggest a systemic autoimmune illness without a clear pattern of one named disease. Many people remain stable. Some develop a more specific pattern over time.",
+"Joint aches, fatigue or sun-sensitive rashes|Cold-triggered finger color changes, mouth ulcers or dry eyes",
+"A positive ANA alone is insufficient. Keep a record of symptoms across different organs.",
+"New chest pain, breathlessness, very low urine output or sudden confusion need emergency assessment.",
+"History and examination guide targeted blood counts, kidney tests, urine checks and antibody tests.|Follow changes over time rather than interpreting a single antibody result in isolation.",
+"Management depends on symptoms. Sun protection, joint care and sometimes hydroxychloroquine may help.|Agree on follow-up and which new symptoms should prompt an earlier visit.",
+["Systemic lupus|Rash, fatigue and joint pain|Characteristic immune and organ findings may emerge.","Mixed connective tissue disease|Raynaud and puffy hands|High anti-U1 RNP with characteristic overlap features."]);
+chapter("autoimmune","ln","Lupus nephritis","Kidney involvement in SLE","foamy urine|blood in urine|leg swelling|high blood pressure",
+"Lupus can inflame the kidney filters without causing pain. Urine testing can reveal a problem before someone feels ill.",
+"Foamy or bloody urine|Swollen ankles, high blood pressure or no symptoms",
+"Ask about urine protein checks at least every 6–12 months with lupus and no known kidney disease, and during flares elsewhere.",
+"Very little urine, rapidly worsening swelling with breathlessness or severe blood pressure symptoms need emergency care.",
+"Check urine sediment, protein-to-creatinine ratio, kidney function and blood pressure. Complement and anti-dsDNA can help track lupus.|ACR conditionally advises biopsy with proteinuria above 0.5 g/g or otherwise unexplained impaired kidney function. Classes III and IV involve proliferative damage. Class V is membranous and can cause heavy protein loss.",
+"Rheumatology and kidney teams tailor combination treatment to biopsy, kidney function and pregnancy plans. Active class III or IV often calls for steroids plus two immune therapies.|ACR advises measuring protein at least every 3 months until complete kidney response, then every 3–6 months with sustained complete response.",
+["Urinary infection|Abnormal urine findings|Burning and a positive culture suggest infection, which can coexist.","Other kidney diseases|Protein loss|Clinical context and sometimes biopsy distinguish other causes."]);
+chapter("autoimmune","ild","Autoimmune interstitial lung disease","CTD-ILD · RA-ILD · pulmonary fibrosis","cough|shortness of breath|fatigue",
+"Inflammation or scarring around the lung air sacs can affect oxygen transfer. This can occur in systemic sclerosis, rheumatoid arthritis, myositis and other autoimmune diseases.",
+"Dry cough|Breathlessness on stairs or reduced walking tolerance",
+"Early disease can be silent. Ask whether your disease and risk factors warrant screening.",
+"Sudden or severe breathlessness, blue lips, chest pain or coughing blood require emergency care.",
+"High-resolution chest CT shows the pattern. Lung function testing measures volume and gas transfer.|A lung specialist reviews trends, medication effects and other explanations including infection.",
+"Options vary by disease and progression. Mycophenolate or rituximab may be considered and selected progressive cases may benefit from antifibrotic therapy.|Systemic sclerosis requires special caution. ACR recommends against glucocorticoids as first-line treatment for its associated ILD.",
+["Pneumonia|Cough and breathlessness|Rapid changes or fever warrant an infection workup.","Pulmonary hypertension|Breathlessness with activity|Heart and pulmonary pressure testing may be needed."]);
+chapter("pediatric","csle","Childhood-onset lupus","Juvenile lupus · pediatric SLE · cSLE","child|rash|fatigue|joint swelling|foamy urine",
+"Lupus in childhood can affect skin, joints, kidneys, blood cells or the nervous system. School, growth and family support belong in the care plan.",
+"Unexplained fever, fatigue, mouth ulcers or a rash after sun exposure|Painful swollen joints or swelling around the eyes",
+"Several symptoms appearing together or recurrent abnormal urine tests deserve pediatric evaluation.",
+"New seizures, confusion, severe breathlessness or markedly reduced urine output need emergency care.",
+"A pediatric team checks blood counts, kidney function, blood pressure, urine protein and lupus antibodies.|A kidney biopsy can guide care when kidney involvement is suspected.",
+"Treatment often includes hydroxychloroquine, with additional medicines based on organ involvement.|Ask about sun protection, infection precautions, school adjustments, growth and handover to adult care.",
+["Juvenile idiopathic arthritis|Joint swelling|Rash, urine or blood count changes may suggest systemic disease.","Viral arthritis|Fever and joint pain|Infections may be brief but require assessment, especially during immune therapy."],"csle ln");
+chapter("pediatric","jdm","Juvenile dermatomyositis","JDM · childhood inflammatory myopathy","child|rash|muscle weakness|swallowing difficulty",
+"Immune inflammation affects the skin and often the muscles. Children may struggle to get up from the floor or climb stairs.",
+"Discolored eyelids or a raised rash over knuckles|Weakness of shoulders, hips or neck",
+"Changes in play, dressing or stair climbing can be more obvious than complaints of weakness.",
+"Trouble swallowing, choking, difficulty breathing or severe abdominal pain needs emergency assessment.",
+"Examine strength, skin and nailfold vessels. Check muscle enzymes, antibodies and often muscle MRI.|A specialist may use biopsy if the diagnosis remains uncertain.",
+"Early treatment often includes corticosteroids with methotrexate. Physiotherapy, sun protection and monitoring for calcium deposits support recovery.",
+["Muscular dystrophy|Difficulty climbing stairs|Inherited patterns and absence of the typical inflammatory rash are clues.","Lupus|Sun-sensitive rash|The knuckle pattern and muscle findings guide assessment."]);
+chapter("myositis","poly","Polymyositis","PM · inflammatory muscle weakness","muscle weakness|swallowing difficulty|fatigue",
+"True polymyositis is uncommon. Many cases once given this label are now recognized as other types of muscle disease.",
+"Progressive weakness around both hips and shoulders|Difficulty lifting objects or rising from a chair",
+"Loss of strength over weeks differs from general tiredness or soreness alone.",
+"Rapid weakness, difficulty swallowing, choking or breathlessness requires emergency assessment.",
+"Review medications, muscle enzymes and antibodies. MRI, electrical testing and muscle biopsy can distinguish subtypes.|Exclude inherited and medication-related causes, inclusion body myositis, necrotizing myopathy and overlap syndromes before assigning this diagnosis.",
+"Specialist treatment may involve steroids, a steroid-sparing medicine and supervised rehabilitation. Reassess unexpected responses.",
+["Inclusion body myositis|Weakness|Slow progression affecting finger flexors and thighs.","Dermatomyositis|Shoulder and hip weakness|Typical skin findings, antibodies or biopsy help distinguish it."]);
+chapter("autoimmune","dil","Drug-induced lupus","Medication-associated lupus · DIL","joint pain|rash|fever|muscle pain",
+"Certain medicines can trigger a lupus-like illness. The timing of symptoms in relation to medicines is a key part of the diagnosis.",
+"Joint aches, fever and fatigue|Some forms mainly cause a rash on sun-exposed skin",
+"Bring a full medication list including drugs started months or years earlier.",
+"New chest pain, breathlessness or a severe blistering rash needs emergency care.",
+"Review exposures such as hydralazine, procainamide and some biologics. ANA and anti-histone antibodies may help but are not definitive.|Check organ function and assess whether symptoms improve after a supervised medication change.",
+"Contact the prescriber before changing treatment. Symptoms often improve after the trigger is withdrawn. Skin protection and symptom treatment may be needed.",
+["Systemic lupus|Rash and joint pain|Organ involvement and symptoms that persist after withdrawal warrant reassessment.","Drug eruption|New rash|Timing and skin examination may suggest a different medication reaction."]);
+chapter("autoimmune","morph","Morphea","Localized scleroderma · morphoea","skin tightening|skin patches|child",
+"Patches or bands of skin become inflamed and firm. Deeper forms can restrict movement or affect growth in children.",
+"Shiny, firm patches with changing color or texture|Linear bands on a limb or the face",
+"A spreading edge or a tightening band across a joint deserves early review.",
+"New visual symptoms or neurologic changes with head or face involvement need urgent assessment.",
+"Clinical examination checks depth, activity and range of motion. Biopsy or imaging may help assess deeper disease.",
+"Limited active plaques may respond to topical therapy or light treatment. Deep, linear or progressive disease may need systemic therapy and physical therapy.",
+["Systemic sclerosis|Tight skin|Raynaud and systemic organ features suggest a different disorder.","Scar|Firm skin|Prior injury and a stable outline may explain a scar."]);
+
+chapter("autoinflam","sapho","SAPHO syndrome","Synovitis, acne, pustulosis, hyperostosis and osteitis","bone pain|skin lesions|chest pain",
+"Bone and joint inflammation can occur alongside severe acne or pustules on palms and soles. Skin and bone symptoms may appear years apart.",
+"Pain around the collarbone or breastbone|Recurrent skin pustules or severe acne",
+"Tender swelling around the front of the chest can accompany a skin flare.",
+"Seek emergency assessment for new chest pain. A painful swollen bone with fever needs urgent evaluation for infection.",
+"Imaging can show thickened or inflamed bone. Clinicians exclude infection and tumors, sometimes by biopsy.",
+"Skin and joint specialists coordinate care. Options may include anti-inflammatory medicines, bone-directed treatment or immune therapies for resistant disease.",
+["Bone infection|Pain and swelling|Cultures and tissue testing can identify infection.","Psoriatic arthritis|Skin and joint symptoms|Nail and finger changes may point to psoriasis."]);
+chapter("pediatric","cno","Chronic nonbacterial osteomyelitis","CNO · CRMO · chronic recurrent multifocal osteomyelitis","child|bone pain|limp|back pain",
+"Inflammation in one or more bones causes recurrent pain, especially in children. The inflammation occurs without bacterial infection.",
+"Limp, localized tenderness or swelling|Pain near the ends of long bones, the collarbone or spine",
+"Pain may move between sites. Some spine lesions cause little discomfort.",
+"Fever with severe focal pain, inability to bear weight or new back pain with weakness requires immediate evaluation.",
+"Whole-body MRI can identify silent sites. Blood tests and sometimes biopsy help rule out infection and cancer.",
+"Anti-inflammatory medicines are often tried first. Persistent or spinal disease may need additional therapy such as bisphosphonates or a TNF inhibitor.|Follow-up includes mobility, growth and imaging when indicated.",
+["Bacterial osteomyelitis|Pain and swelling|Cultures may identify a pathogen.","Bone tumor|Persistent focal pain|Imaging and sometimes biopsy are essential."]);
+chapter("autoinflam","traps","TNF receptor-associated periodic syndrome","TRAPS · TNFRSF1A","fever|muscle pain|rash|abdominal pain",
+"Inherited changes in an inflammatory pathway can cause recurrent long fever episodes, often with migrating muscle pain and rash.",
+"Fever lasting days to weeks|Abdominal pain, painful rash or puffy eyelids",
+"Ask about similar attacks in relatives and record how long episodes last.",
+"Do not assume severe abdominal pain, chest pain or fever with marked illness is a routine flare. Seek urgent assessment.",
+"Assess inflammation during and between attacks. A specialist interprets TNFRSF1A testing alongside symptoms.|Monitor urine protein for complications of ongoing inflammation.",
+"IL-1 blocking therapy may control attacks. Discuss long-term inflammation monitoring and genetic counseling.",
+["Familial Mediterranean fever|Repeated fever and abdominal pain|Episodes are often shorter.","Mevalonate kinase deficiency|Periodic fever|Early onset, swollen glands and gastrointestinal symptoms can be clues."]);
+chapter("autoinflam","mkd","Mevalonate kinase deficiency","MKD · HIDS · hyper-IgD syndrome","fever|child|diarrhea|abdominal pain|rash",
+"An inherited enzyme problem can cause episodes of uncontrolled inflammation, usually beginning in early childhood.",
+"Several days of fever with swollen glands|Abdominal pain, diarrhea, mouth sores or rash",
+"Keep a fever diary showing illness triggers and recovery between episodes.",
+"A very ill child, dehydration or unusual drowsiness needs immediate medical assessment.",
+"Urine mevalonic acid during an attack and specialist MVK genetic testing can help confirm the diagnosis.|IgD levels alone cannot establish the diagnosis.",
+"Specialists may offer IL-1 blockade or other treatment depending on frequency and severity. Families benefit from a written fever plan.",
+["TRAPS|Repeated fevers|Longer attacks with migrating muscle pain may suggest TRAPS.","Infection|Fever and swollen glands|Check for infection at each concerning episode."]);
+chapter("arthritis","rs3pe","RS3PE syndrome","Remitting seronegative symmetrical synovitis with pitting edema","hand pain|joint swelling|swollen fingers|symmetric",
+"Older adults can develop sudden inflammation and striking swelling on the backs of both hands. Gentle pressure can leave a temporary dent.",
+"Rapidly swollen hands or feet|Stiff fingers and difficulty closing the hand",
+"Rings can suddenly feel tight. Swelling often extends beyond the joints.",
+"Acute shortness of breath or a hot painful joint needs immediate evaluation.",
+"Review medications, kidney and heart health. Ultrasound can show inflamed tendon sheaths. Rheumatoid factor is usually negative.|Review unexplained weight loss, atypical course or incomplete response and discuss appropriate cancer screening.",
+"Clinicians often use a supervised course of corticosteroids after excluding mimics. Monitor recurrence and reconsider the diagnosis if improvement is incomplete.",
+["Rheumatoid arthritis|Hand inflammation|Persistent synovitis and erosions may develop in RA.","Heart failure|Fluid retention|Breathlessness and dependent leg edema are important clues."]);
+chapter("bone-pain","iron2","Hemochromatosis arthropathy","Iron overload · haemochromatosis","hand pain|knee pain|stiffness",
+"Excess iron storage can accompany joint damage that resembles osteoarthritis or calcium crystal arthritis. Hand symptoms can be an early clue.",
+"Pain or stiffness at the index and middle knuckles|Joint swelling or intermittent crystal attacks",
+"An unusual pattern of knuckle arthritis at a younger age or a family history of iron overload can prompt testing.",
+"A new hot swollen joint requires immediate assessment for infection.",
+"Transferrin saturation and ferritin help assess iron stores. Inflammation can also raise ferritin.|Hand films may show hook-shaped bone spurs. Further iron studies or genetic testing depend on the findings.",
+"Treat iron overload with the appropriate specialist to protect organs. Joint symptoms may persist and need separate therapy and rehabilitation.",
+["Osteoarthritis|Bony hand pain|Typical hand OA more often involves finger ends or the thumb base.","CPPD|Crystal attacks|The two can coexist."]);
+chapter("bone-pain","giop","Glucocorticoid-induced osteoporosis","GIOP · steroid-related fracture risk","fracture|height loss|back pain",
+"Long-term steroid treatment can weaken bone. Fracture risk can rise before any change is felt.",
+"Often no symptoms before a fracture|Loss of height or pain from a compressed spinal bone",
+"Discuss fracture prevention when a prolonged steroid course is planned.",
+"Sudden severe back or hip pain after minor trauma needs urgent evaluation. New leg weakness or loss of bladder control requires emergency care.",
+"Review prior fractures, falls, steroid dose and duration. ACR recommends early risk assessment for adults starting or continuing at least 2.5 mg/day prednisone equivalent for over three months.|Bone density and vertebral assessment can reveal silent fractures. Age determines whether fracture risk calculators apply.",
+"Review calcium intake, vitamin D, resistance exercise and fall prevention. Medication options depend on fracture risk and kidney function.|Plan follow-up before changing bone therapy. Never stop long-term steroids abruptly without medical guidance.",
+["Osteoporosis|Fragility fractures|Steroid exposure can add risk even at similar bone density.","Mechanical back pain|Back pain|New pain after minimal trauma raises concern for fracture."]);
+Object.assign(DDX_LINK,{"Undifferentiated connective tissue disease":["uctd"],"TRAPS":["traps"],"CPPD":["cppd"],"Systemic sclerosis":["ssc"],"Rheumatoid arthritis":["ra"],"Familial Mediterranean fever":["fmf"],"Dermatomyositis":["dermatomyositis"],"Inclusion body myositis":["ibm"],"Juvenile idiopathic arthritis":["jia"],"Psoriatic arthritis":["psa"],"Osteoarthritis":["oa"],"Systemic lupus":["sle"],"Mixed connective tissue disease":["mctd"],"Lupus":["sle"],"Viral arthritis":["viral-arthritis"]});
+
+Object.assign(SOURCES,{
+ "capsafety": [
+  "Diagnosis and Management of Catastrophic Antiphospholipid Syndrome and the Potential Impact of the 2023 ACR/EULAR Antiphospholipid Syndrome Classification Criteria",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10967298/"
+ ],
+ "med": [
+  "Altering the natural history of rheumatoid arthritis: The role of immunotherapy and biologics in orthopaedic care - PMC",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6919343/"
+ ],
+ "bloodsafety": [
+  "Coughing up blood - NHS",
+  "https://www.nhs.uk/symptoms/coughing-up-blood/"
+ ],
+ "gut": [
+  "Microbial Influences of Mucosal Immunity in Rheumatoid Arthritis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7876727/"
+ ],
+ "renalsafety": [
+  "The 2024 British Society for Rheumatology guideline for management of systemic sclerosis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11534099/"
+ ],
+ "setpoint2": [
+  "Vagus Nerve-Mediated Neuroimmune Modulation for Rheumatoid Arthritis following Tumor Necrosis Factor Inhibitor Treatment: a Post-hoc Analysis of RESET-RA.",
+  "https://pubmed.ncbi.nlm.nih.gov/43110442/"
+ ],
+ "safety2": [
+  "RINVOQ/RINVOQ LQ",
+  "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211675s037lbl.pdf#page=1"
+ ],
+ "raexercise": [
+  "Exercise & Arthritis | American College of Rheumatology",
+  "https://rheumatology.org/exercise-and-arthritis"
+ ],
+ "photoHand": [
+  "Image:Swan-Neck Deformity-MSD Manual Consumer Version",
+  "https://www.msdmanuals.com/home/multimedia/image/swan-neck-deformity"
+ ],
+ "risk2": [
+  "Long-term outcomes of abatacept in individuals at risk of developing rheumatoid arthritis (ALTO): a randomised, double-blind, placebo-controlled trial.",
+  "https://pubmed.ncbi.nlm.nih.gov/41576971/"
+ ],
+ "bcell2": [
+  "Chimeric antigen receptor T-cell therapy in autoimmune diseases",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11611814/"
+ ]
+});
+</script>
+<script>
 const DIS = [];
 AREAS.forEach(a => a.subs.forEach(s => s.diseases.forEach(d => { d.area = a; d.sub = s; DIS.push(d); })));
 DIS.forEach(d => { d.ddx = d.ddx || DDX[d.id] || []; });
 
 // ===== Merge weekly updates and mark what is new =====
 const NEW_TXT = new Set();
-const NEW_IDS = new Set();
+const NEW_IDS = new Set(DIS.filter(d=>d.chapter && SITE_UPDATED <= "2027-01-25").map(d=>d.id));
 const dayNum = s => Math.floor(Date.parse(s + "T12:00:00Z") / 864e5);
 const isNew = w => w.added && dayNum(w.added) >= dayNum(SITE_UPDATED) - 6;
 const NEW_NEWS = [];
@@ -1408,7 +1929,7 @@ function renderSide(cur) {
   const curD = DIS.find(d => d.id === cur);
   const curA = curD ? curD.area.id : (AREAS.find(a => a.id === cur) || {}).id;
   if (curA) openAreas.add(curA);
-  $side.innerHTML = `<h4>Areas of rheumatology</h4>` + AREAS.map(a => `
+  $side.innerHTML = `<div class="tlinks"><a href="#learn">Learning center ${NEWB}</a><a href="#emergencies" style="color:var(--red)">Urgent warning signs</a></div><h4>Areas of rheumatology</h4>` + AREAS.map(a => `
     <div class="tarea ${openAreas.has(a.id) ? "open" : ""}" data-a="${a.id}">
       <button class="${curA === a.id ? "on" : ""}" data-toggle="${a.id}"><span class="dot" style="background:${a.color}"></span>${esc(a.short)}${a.subs.some(s => s.diseases.some(d => NEW_IDS.has(d.id))) ? NEWB : ""}<span class="chev">▶</span></button>
       <div class="tsub">
@@ -1416,7 +1937,7 @@ function renderSide(cur) {
         ${a.subs.map(s => `<div class="sl">${esc(s.name)}</div>${s.diseases.map(d => `<a href="#${d.id}" class="${cur === d.id ? "on" : ""}">${esc(short(d.name))}${NEW_IDS.has(d.id) ? NEWB : ""}</a>`).join("")}`).join("")}
       </div>
     </div>`).join("") +
-    `<h4 style="margin-top:18px">Reference</h4><div class="tlinks">
+    `<h4>Explore</h4><div class="tlinks">${learnLinks(cur)}</div><h4 style="margin-top:18px">Reference</h4><div class="tlinks">
       ${[["symptoms","Symptom finder"],["labs","Labs & tests"],["drugs","Drug guide"],["joints","Joint pattern map"],["calculators","Activity calculators"],["emerging","Emerging therapies"],["complementary","Complementary care"],["saved","Saved conditions"],["updates","What's new"],["about","About & sources"]].map(([k,l]) => `<a href="#${k}" class="${cur === k ? "on" : ""} ${k === "complementary" ? "altonly" : ""}">${esc(l)}</a>`).join("")}
     </div>`;
 }
@@ -1432,7 +1953,7 @@ const table = (heads, rows, cls = "") => `<div class="card ddt"><div class="ddro
 const DISC = `<div class="disc">Educational content only. It does not replace evaluation by a rheumatologist or your own clinician, and drug labels, warnings, and guidelines change — check current prescribing information.</div>`;
 
 function ddxName(d, n) {
-  const ids = (DDX_LINK[n] || []).filter(id => id !== d.id && DIS.find(x => x.id === id));
+  const ids = (DDX_LINK[n] || DIS.filter(x=>x.name===n).map(x=>x.id)).filter(id => id !== d.id && DIS.find(x => x.id === id));
   const nl = DDX_NEURO[n] || [];
   if (ids.length === 1 && !nl.length) return `<a href="#${ids[0]}">${esc(n)} →</a>`;
   const links = ids.map(id => `<a href="#${id}">${esc(short(DIS.find(x => x.id === id).name))} →</a>`)
@@ -1445,20 +1966,20 @@ function vHome() {
   const nUpd = DIS.reduce((t, d) => t + (d.upd ? d.upd.length : 0), 0) + EXTRA_UPD.length;
   return `
   <div class="hero">
-    <h1>RheumAtlas</h1>
+    <h1>RheumAtlas</h1><a class="launch" href="#learn">${NEWB} Explore the learning center <span>19 chapters · Visual guides · Cases →</span></a>
     <p class="checked">Checked for new approvals, guidelines and therapies: <b>${fmtDate(SITE_UPDATED)}</b>${newCount ? ` · <a href="#updates">${newCount} new item${newCount === 1 ? "" : "s"} this update ${NEWB}</a>` : " · no changes found in the latest check"}</p>
     <p class="lede">A comprehensive, plain-language reference to rheumatic and musculoskeletal disease: how each condition presents, the warning signs that need prompt care, how it is diagnosed and told apart from look-alikes, and how it is treated today — with links to the guidelines behind it.</p>
     <div class="stats">
       <div class="stat"><b>${AREAS.length}</b><span>disease areas</span></div>
-      <div class="stat"><b>${DIS.length}</b><span>conditions</span></div>
+      <div class="stat"><b>${DIS.length}</b><span>condition guides</span></div>
       <div class="stat"><b>${DIS.reduce((t, d) => t + d.ddx.length, 0)}</b><span>differential-diagnosis rows</span></div>
       <div class="stat"><b>${nUpd}</b><span>dated updates</span></div>
     </div>
   </div>
   <div class="emerg">
-    <h3>Get same-day or emergency care for these</h3>
+    <h3>Get same-day or emergency care for these · <a href="#emergencies">Urgent guide →</a></h3>
     <ul class="clean" style="--c:#c92a2a">
-      <li>A hot, swollen joint with fever — septic arthritis is treated as an emergency</li>
+      <li>A suddenly painful, hot or swollen joint needs immediate evaluation for infection, even without fever.</li>
       <li>Sudden vision loss, or new headache with jaw pain or scalp tenderness after age 50 (giant cell arteritis)</li>
       <li>Coughing blood, breathlessness, or rapidly rising creatinine in someone with vasculitis or lupus</li>
       <li>Muscle weakness with trouble breathing or swallowing, or with chest pain on cancer immunotherapy</li>
@@ -1466,7 +1987,7 @@ function vHome() {
       <li>A child with prolonged fever plus red eyes and lips (Kawasaki disease), or persistent fever with falling blood counts (MAS)</li>
     </ul>
   </div>
-  <h2>Disease areas</h2>
+  ${learningStrip()}<h2>Disease areas</h2>
   <div class="grid">${AREAS.map(a => `
     <a class="card acard" style="--c:${a.color}" href="#${a.id}">
       <b>${esc(a.name)}</b><p>${esc(a.blurb)}</p>
@@ -1508,9 +2029,13 @@ function vDisease(d) {
   const i = DIS.indexOf(d), prev = DIS[i - 1], next = DIS[i + 1], c = d.area.color;
   return `
   <div class="crumbs"><a href="#home">Home</a> › <a href="#${d.area.id}">${esc(d.area.name)}</a> › ${esc(d.sub.name)}</div>
-  <h1>${esc(d.name)}${NEW_IDS.has(d.id) ? `<span class="newb big">Updated ${fmtDate(SITE_UPDATED)}</span>` : ""}${saveBtn(d.id)}</h1>
+  <h1>${esc(d.name)}${NEW_IDS.has(d.id) ? `<span class="newb big">${d.chapter ? "Added Dec 25, 2026" : "Updated "+fmtDate(SITE_UPDATED)}</span>` : ""}${saveBtn(d.id)}</h1>
   ${d.aka ? `<div class="aka">Also called: ${esc(d.aka)}</div>` : ""}
   <div class="depthbar">View:<span class="seg"><button type="button" data-depth="foundations" class="${DEPTH_CLIN ? "" : "on"}" title="Plain-language essentials: overview, symptoms, warning signs, treatment">Foundations</button><button type="button" data-depth="clinical" class="${DEPTH_CLIN ? "on" : ""}" title="Everything, including diagnosis, look-alike tables and references">Clinical depth</button></span></div>
+  ${chapterTools(d)}
+  ${visualCompanion(d)}${d.id==="ra"||d.id==="early"?timeline():""}
+  ${foundation(d)}
+  <div class="clin">
   <div class="pills">${SECS.filter(([k]) => has(d, k)).map(([k, l]) => `<button class="pill${CLIN_SECS.has(k) ? " clin" : ""}" data-jump="${k}">${l}</button>`).join("")}</div>
   <p class="lede sec" id="sec-ov">${esc(d.ov)}</p>
   <div class="two">
@@ -1528,12 +2053,11 @@ function vDisease(d) {
   ${d.tx.filter(([, items]) => items.length).map(([t, items]) => `<div class="card txg" style="--c:${c};margin-bottom:12px"><h3>${esc(t)}</h3>${list(items, c)}</div>`).join("")}
   ${has(d, "alt") ? `<h2 class="sec" id="sec-alt">Complementary &amp; lifestyle approaches</h2><div class="altnote">These add to — never replace — the medical treatment above. Evidence labels show how strong the support is; tell your care team about any supplement or herb, since some interact with rheumatology drugs (<a href="#complementary">safety list</a>).</div>${altBlock(d.alt)}${d.altRefs && d.altRefs.length ? `<p class="secnote" style="margin-top:4px">Sources for this section are listed under References.</p>` : ""}` : ""}
   ${has(d, "upd") ? `<div class="card k-upd sec" id="sec-upd" style="margin-top:12px"><h3>Recent updates</h3>${list(d.upd, c)}</div>` : ""}
-  <div class="foundnote">Foundations view is on: diagnosis details, the look-alike table and references are hidden. <button type="button" data-depth="clinical">Switch to Clinical depth</button> to see everything.</div>
   <div class="clin">
   <h2 class="sec" id="sec-refs">References</h2>
   ${refList(ALT_ON && d.altRefs ? d.refs.concat(d.altRefs.filter(r => !d.refs.some(x => x[1] === r[1]))) : d.refs)}
   </div>
-  <div class="pager">
+  </div><div class="pager">
     ${prev ? `<a href="#${prev.id}"><small>← Previous</small>${esc(prev.name)}</a>` : `<span></span>`}
     ${next ? `<a href="#${next.id}" style="text-align:right"><small>Next →</small>${esc(next.name)}</a>` : `<span></span>`}
   </div>
@@ -1550,9 +2074,9 @@ function vSymptoms() {
   <div class="crumbs"><a href="#home">Home</a> › Symptom finder</div>
   <h1>Symptom finder</h1>
   <p class="lede">Select symptoms to see which conditions in the atlas share them, ranked by how many match. A starting point for a conversation with a clinician, not a diagnosis.</p>
-  <div class="chips">${tags.map(t => `<button class="chip ${picked.has(t) ? "on" : ""}" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+  <a href="#emergencies" class="launch">Check urgent warning signs first →</a><div class="chips">${tags.map(t => `<button class="chip ${picked.has(t) ? "on" : ""}" aria-pressed="${picked.has(t)}" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>
   ${picked.size ? `
-    <div class="hit"><b>${hits.length}</b> condition${hits.length === 1 ? "" : "s"} match · <a href="#symptoms" data-clear="1" style="color:var(--accent)">clear selection</a></div>
+    ${warning()}<div class="hit"><b>${hits.length}</b> condition${hits.length === 1 ? "" : "s"} match · <a href="#symptoms" data-clear="1" style="color:var(--accent)">clear selection</a></div>
     <div class="grid">${hits.map(({d, n}) => `
       <a class="card dcard" style="border-top:3px solid ${d.area.color}" href="#${d.id}">
         <b>${esc(d.name)}</b><p>${esc(d.ov)}</p><span class="badge">${n} of ${picked.size} selected</span>
@@ -1564,7 +2088,7 @@ function vSymptoms() {
 function vLabs() {
   return `
   <div class="crumbs"><a href="#home">Home</a> › Labs &amp; tests</div>
-  <h1>Labs &amp; tests</h1>
+  <h1>Labs &amp; tests</h1><a class="launch" href="#labpractice">Try the lab simulator →</a>
   <p class="lede">What the common rheumatology tests measure and how to read them. No single test diagnoses most rheumatic diseases; results are interpreted with symptoms and examination.</p>
   ${LABS.map(g => `<h2>${esc(g.g)}</h2>${table(["Test", "What it shows", "Interpretation and caveats"], g.rows)}`).join("")}
   <h2>Before starting immunosuppressive therapy</h2>
@@ -1575,7 +2099,7 @@ function vLabs() {
 function vDrugs() {
   return `
   <div class="crumbs"><a href="#home">Home</a> › Drug guide</div>
-  <h1>Drug guide</h1>
+  <h1>Drug guide</h1><a class="launch" href="#medications">Compare medications and targets →</a>
   <p class="lede">The main drug classes used in rheumatology, what they treat, and the key safety points. Doses and monitoring schedules are set by the prescriber and the product label.</p>
   ${DRUGS.map(g => `<h2>${esc(g.g)}</h2>${table(["Drug or class", "Main uses", "Key safety and monitoring"], g.rows)}`).join("")}
   <h2>Pregnancy and breastfeeding</h2>
@@ -1584,18 +2108,18 @@ function vDrugs() {
   <h2>Vaccines on immunosuppression</h2>
   <div class="card">${list(VACC)}</div>
   <h2>References</h2>
-  ${refList([["Sammaritano LR, et al. 2020 ACR Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases. Arthritis Rheumatol. 2020", pm("2020 American College of Rheumatology Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases")],["Bass AR, et al. 2022 ACR Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases. Arthritis Care Res. 2023", pm("2022 American College of Rheumatology Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases")],["Ytterberg SR, et al. Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis (ORAL Surveillance). N Engl J Med. 2022", pm("Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis")],["Rosenbaum JT, et al. AAO Recommendations on Screening for Hydroxychloroquine Retinopathy (2016 revision). Ophthalmology. 2016", pm("Recommendations on Screening for Chloroquine and Hydroxychloroquine Retinopathy (2016 Revision)")]])}
+  ${refList([["Sammaritano LR, et al. 2020 ACR Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases. Arthritis Rheumatol. 2020", pm("2020 American College of Rheumatology Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases")],["Bass AR, et al. 2022 ACR Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases. Arthritis Care Res. 2023", pm("2022 American College of Rheumatology Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases")],["Ytterberg SR, et al. Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis (ORAL Surveillance). N Engl J Med. 2022", pm("Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis")],SOURCES.hcq,SOURCES.vacc,SOURCES.cdc])}
   ${DISC}`;
 }
 
 function vEmerging() {
   return `
   <div class="crumbs"><a href="#home">Home</a> › Emerging therapies</div>
-  <h1>Emerging therapies</h1>
-  <p class="lede">Treatments in development or newly arriving in rheumatology, and where they stand as of November 2026. Investigational therapies are available only in clinical trials.</p>
+  <h1>Emerging therapies</h1><a class="launch" href="#research">${NEWB} Research center · Compare studies →</a>
+  <p class="lede">Treatments in development or newly arriving in rheumatology, with selected updates through December 2026. Trial status changes. Confirm eligibility with the study team.</p>
   ${EMERGING.map(e => `<div class="card emcard" style="--c:${e.c}"><h3>${esc(e.t)}</h3>${list(e.items, e.c)}</div>`).join("")}
   <h2>References</h2>
-  ${refList(EMERGING_REFS)}
+  ${refList([SOURCES.fda,...EMERGING_REFS])}
   ${DISC}`;
 }
 
@@ -1631,7 +2155,7 @@ function vUpdates() {
     .concat(EXTRA_UPD).sort((a, b) => dkey(b.u) - dkey(a.u));
   return `
   <div class="crumbs"><a href="#home">Home</a> › What's new</div>
-  <h1>What's new</h1>
+  <h1>What's new</h1><div class="card"><b>Dec 25, 2026 · Learning center ${NEWB}</b><p>Explore 19 added chapters, immune pathways, clinical images and practice cases. Calculators now wait for valid inputs. The symptom finder highlights urgent signs independently of match counts.</p><a href="#learn">Explore additions →</a></div>
   <p class="lede">Approvals, safety actions, and guideline changes recorded in the atlas, newest first (${items.length} items). Each links to the condition page and its sources.</p>
   ${latestPanel()}
   <h2>All dated updates</h2>
@@ -1648,34 +2172,28 @@ function vAbout() {
   <p class="lede">RheumAtlas is a plain-language reference for rheumatic and musculoskeletal conditions. Condition pages draw on guidelines and classification criteria from the American College of Rheumatology (ACR), the European Alliance of Associations for Rheumatology (EULAR), ASAS, GRAPPA, KDIGO, AHA, IDSA, and specialty consensus statements, with dated news sources for recent approvals.</p>
   <div class="card"><h3>Each condition page includes</h3>${list(["Overview, symptoms, and early warning clues","Red flags that need prompt or emergency care","Diagnosis, including tests and classification criteria","A differential-diagnosis table of look-alike conditions","Treatment organized by stage or severity, recent updates, and references"])}</div>
   <h2>Limitations</h2>
-  <div class="card">${list(["Drug approvals, boxed warnings, and guideline versions change; check current prescribing information", "Recent approvals were checked against news and regulatory sources in November 2026; background clinical content reflects established guidelines but has not been reviewed by a clinician", "Individual care depends on history, examination, other conditions, pregnancy plans, and local availability", "Some reference links open a PubMed search for the cited title rather than the article page"], "var(--amber)")}</div>
+  <div class="card">${list(["Drug approvals, boxed warnings, and guideline versions change; check current prescribing information", "The home page dates the approval check. Learning materials were added December 25, 2026. Content has not been independently reviewed by a clinician.", "Individual care depends on history, examination, other conditions, pregnancy plans, and local availability", "Some reference links open a PubMed search for the cited title rather than the article page"], "var(--amber)")}</div>
   <div class="disc">For emergencies, call your local emergency number. This site does not provide medical advice.</div>`;
 }
 
-const hay = d => (d.name + " " + (d.aka || "") + " " + d.tags.join(" ") + " " + d.ov + " " + d.tx.map(t => t[0] + " " + t[1].join(" ")).join(" ")).toLowerCase();
-DIS.forEach(d => { d._h = hay(d); d._ha = (d.alt || []).map(i => i.t + " " + i.n).join(" ").toLowerCase(); d._n = (d.name + " " + (d.aka || "")).toLowerCase(); });
-function search(q) {
-  const s = q.trim().toLowerCase();
-  if (s.length < 2) return [];
-  return DIS.map(d => ({d, r: d._n.includes(s) ? 0 : d.tags.some(t => t.includes(s)) ? 1 : d._h.includes(s) ? 2 : ALT_ON && d._ha.includes(s) ? 3 : 9})).filter(x => x.r < 9).sort((a, b) => a.r - b.r).slice(0, 10).map(x => x);
-}
+function search(q) {return searchAtlas(q);}
 
 function render(keep) {
   const id = location.hash.slice(1) || "home";
   document.body.classList.remove("nav");
   document.querySelectorAll(".toplinks a").forEach(a => a.classList.toggle("on", a.dataset.v === id));
-  const views = {complementary: vComplementary, home: vHome, symptoms: vSymptoms, labs: vLabs, drugs: vDrugs, emerging: vEmerging, updates: vUpdates, about: vAbout, joints: vJoints, calculators: vCalculators, saved: vSaved};
+  const views = {...learningViews, complementary: vComplementary, home: vHome, symptoms: vSymptoms, labs: vLabs, drugs: vDrugs, emerging: vEmerging, updates: vUpdates, about: vAbout, joints: vJoints, calculators: vCalculators, saved: vSaved};
   let html, cur = id;
-  if (views[id]) html = views[id]();
+  if (Object.hasOwn(views,id)) html = views[id]();
   else {
     const a = AREAS.find(x => x.id === id), d = DIS.find(x => x.id === id);
     if (a) html = vArea(a); else if (d) html = vDisease(d); else { html = vHome(); cur = "home"; }
   }
-  $view.innerHTML = html;
+  $view.innerHTML = html; $view.dataset.route=location.hash;
   renderSide(cur);
   if (!keep) window.scrollTo({top: 0});
 }
-window.addEventListener("hashchange", render);
+window.addEventListener("hashchange", () => {if (!$view.querySelector(".targetRow") || !["#labs","#drugs"].includes(location.hash) || $view.dataset.route!==location.hash) render(false)});
 
 $view.addEventListener("click", e => {
   const j = e.target.closest("[data-jump]");
@@ -1685,20 +2203,23 @@ $view.addEventListener("click", e => {
   if (!c) return;
   const t = c.dataset.t;
   picked.has(t) ? picked.delete(t) : picked.add(t);
-  const y = window.scrollY; $view.innerHTML = vSymptoms(); window.scrollTo({top: y});
+  const y = window.scrollY; $view.innerHTML = vSymptoms(); window.scrollTo({top:y});
+  const alertBox = $("#urgent-match");
+  if (alertBox) { alertBox.focus({preventScroll:true}); alertBox.scrollIntoView({block:"nearest"}); }
+  else Array.from($view.querySelectorAll("[data-t]")).find(b=>b.dataset.t===t)?.focus({preventScroll:true});
 });
 
 $q.addEventListener("input", () => {
   if (!$q.value.trim()) { $res.classList.remove("show"); return; }
   const hits = search($q.value);
-  $res.innerHTML = hits.length ? hits.map(({d, r}) => `<a class="res" href="#${d.id}"><b>${esc(d.name)}</b><small>${esc(d.area.name)}${r === 2 ? " · mentioned in treatment or overview" : r === 3 ? " · complementary approaches" : ""}</small></a>`).join("") : `<div class="nores">No matches</div>`;
+  $res.innerHTML = hits.length ? hits.map(({d, r}) => `<a class="res" href="#${d.id}"><b>${esc(d.name)}</b><small>${esc(d.area.name)}${r === 2 ? " · in chapter" : r === 3 ? " · complementary approaches" : ""}</small></a>`).join("") : `<div class="nores">No matches</div>`;
   $res.classList.add("show");
 });
 $q.addEventListener("keydown", e => {
-  if (e.key === "Enter") { const f = $res.querySelector("a"); if (f) { location.hash = f.getAttribute("href"); $q.value = ""; $res.classList.remove("show"); $q.blur(); } }
+  if (e.key === "Enter") { const f = $res.querySelector("a"); if (f) { openResult(f); $q.value = ""; $res.classList.remove("show"); $q.blur(); } }
   if (e.key === "Escape") { $q.value = ""; $res.classList.remove("show"); $q.blur(); }
 });
-$res.addEventListener("click", () => { $res.classList.remove("show"); $q.value = ""; });
+$res.addEventListener("click", e => { const a=e.target.closest("a");if(a&&!e.metaKey&&!e.ctrlKey){e.preventDefault();openResult(a)} $res.classList.remove("show"); $q.value = ""; });
 document.addEventListener("keydown", e => { if (e.key === "/" && document.activeElement !== $q && !/input|textarea/i.test(document.activeElement.tagName)) { e.preventDefault(); $q.focus(); } });
 document.addEventListener("click", e => { if (!e.target.closest(".search")) $res.classList.remove("show"); });
 $("#navbtn").addEventListener("click", () => document.body.classList.toggle("nav"));
@@ -1816,7 +2337,14 @@ const CALC_FIELDS = {
   asdas: [["back","Back pain (0–10)","",0,10,0.5],["stiff","Morning stiffness duration (0–10)","0 = none, 10 = 2 hours or more",0,10,0.5],["apga","Patient global (0–10)","",0,10,0.5],["periph","Peripheral pain/swelling (0–10)","",0,10,0.5],["acrp","CRP (mg/L)","",0,300,0.1]]
 };
 const CALC_DEF = {tjc:4,sjc:3,esr:28,crp:8,pga:5,ega:4,back:5,stiff:4,apga:5,periph:3,acrp:8};
-const calcVal = {...CALC_DEF};
+const calcVal = Object.fromEntries(Object.keys(CALC_DEF).map(k=>[k,""]));
+let example = false;
+const fields = Object.values(CALC_FIELDS).flat();
+function checked([k,l,h,min,max,step]) {
+ const raw=calcVal[k], n=Number(raw);
+ return raw!=="" && Number.isFinite(n) && n>=min && n<=max && (step!==1 || Number.isInteger(n)) ? n : NaN;
+}
+
 const BANDS = {
   das: [[2.6,"Remission",0,"<"],[3.2,"Low activity",1],[5.1,"Moderate activity",2],[Infinity,"High activity",3]],
   cdai: [[2.8,"Remission",0],[10,"Low activity",1],[22,"Moderate activity",2],[Infinity,"High activity",3]],
@@ -1825,7 +2353,7 @@ const BANDS = {
 };
 const band = (v, key) => { for (const [cut, lbl, cls, op] of BANDS[key]) if (op === "<" ? v < cut : v <= cut) return `<span class="band b${cls}">${lbl}</span>`; };
 function calcScores() {
-  const v = calcVal, gh = v.pga * 10;
+  const v = Object.fromEntries(fields.map(f=>[f[0],checked(f)])), gh = v.pga * 10;
   const das = 0.56 * Math.sqrt(v.tjc) + 0.28 * Math.sqrt(v.sjc) + 0.70 * Math.log(Math.max(1, v.esr)) + 0.014 * gh;
   const dasc = 0.56 * Math.sqrt(v.tjc) + 0.28 * Math.sqrt(v.sjc) + 0.36 * Math.log(v.crp + 1) + 0.014 * gh + 0.96;
   const cdai = v.tjc + v.sjc + v.pga + v.ega;
@@ -1833,7 +2361,7 @@ function calcScores() {
   const asdas = 0.12 * v.back + 0.06 * v.stiff + 0.11 * v.apga + 0.07 * v.periph + 0.58 * Math.log(Math.max(2, v.acrp) + 1);
   return {das, dasc, cdai, sdai, asdas};
 }
-const scoreBox = (lbl, val, key, dp) => `<div class="score"><div><small style="color:var(--muted);font-size:12px">${lbl}</small><br><b>${val.toFixed(dp)}</b></div>${band(val, key)}</div>`;
+const scoreBox = (lbl, val, key, dp) => !Number.isFinite(val) ? `<div class="score"><strong>${lbl}</strong><small>Needs ${fields.filter(f=>({"DAS28-ESR":"tjc sjc esr pga","DAS28-CRP":"tjc sjc crp pga","CDAI":"tjc sjc pga ega","SDAI":"tjc sjc pga ega crp","ASDAS-CRP":"back stiff apga periph acrp"})[lbl].split(" ").includes(f[0]) && !Number.isFinite(checked(f))).map(f=>f[1]).join(", ")}</small></div>` : `<div class="score"><div><small style="color:var(--muted);font-size:12px">${lbl}</small><br><b>${val.toFixed(dp)}</b></div>${band(val, key)}</div>`;
 function calcResults() {
   const s = calcScores();
   return {
@@ -1842,22 +2370,23 @@ function calcResults() {
     asdas: scoreBox("ASDAS-CRP", s.asdas, "asdas", 2)
   };
 }
-const calcInputs = set => CALC_FIELDS[set].map(([k, l, h, mn, mx, st]) => `<label><span>${l}${h ? `<small>${h}</small>` : ""}</span><input type="number" inputmode="decimal" data-calc="${k}" min="${mn}" max="${mx}" step="${st}" value="${calcVal[k]}"></label>`).join("");
+const calcInputs = set => CALC_FIELDS[set].map(([k, l, h, mn, mx, st]) => `<label><span>${l}${h ? `<small>${h}</small>` : ""}</span><input type="number" inputmode="decimal" data-calc="${k}" min="${mn}" max="${mx}" step="${st===1?1:"any"}" required value="${esc(calcVal[k])}"></label>`).join("");
 function vCalculators() {
   const r = calcResults();
   return `
   <div class="crumbs"><a href="#home">Home</a> › Disease activity calculators</div>
   <h1>Disease activity calculators</h1>
   <p class="lede">The composite scores used in treat-to-target care. Enter values and the scores update as you type. Results are for learning and tracking trends; treatment decisions rest with the clinician.</p>
+  <div class="actions"><button class="pill" data-fill="example">Load example</button><button class="pill" data-fill="clear">Clear all</button><strong id="calc-mode">${example?"Example data · clear before entering your values":"Only complete, valid scores are shown"}</strong></div>
   <div class="calcgrid">
     <div class="card calc"><h3>Rheumatoid arthritis — shared inputs</h3>${calcInputs("rheum")}
       <p class="fx">Joint counts use the 28 joints: shoulders, elbows, wrists, MCPs 1–5, PIPs 1–5 and knees, both sides.</p></div>
-    <div class="card calc"><h3>DAS28</h3><div id="out-das">${r.das}</div>
+    <div class="card calc"><h3>DAS28</h3><div aria-live="polite" id="out-das">${r.das}</div>
       <p class="fx">DAS28-ESR = 0.56√TJC + 0.28√SJC + 0.70·ln(ESR) + 0.014·PtGlobal(0–100).<br>DAS28-CRP = 0.56√TJC + 0.28√SJC + 0.36·ln(CRP+1) + 0.014·PtGlobal + 0.96.<br>Bands: remission &lt;2.6 · low ≤3.2 · moderate ≤5.1 · high &gt;5.1. DAS28-CRP tends to read lower than DAS28-ESR, so the same cut-offs can overstate remission.</p>
-      <h3 style="margin-top:16px">CDAI and SDAI</h3><div id="out-cdai">${r.cdai}</div>
+      <h3 style="margin-top:16px">CDAI and SDAI</h3><div aria-live="polite" id="out-cdai">${r.cdai}</div>
       <p class="fx">CDAI = TJC + SJC + PtGlobal + EvalGlobal (no lab needed). Remission ≤2.8 · low ≤10 · moderate ≤22 · high &gt;22.<br>SDAI = CDAI + CRP (mg/dL). Remission ≤3.3 · low ≤11 · moderate ≤26 · high &gt;26.</p></div>
     <div class="card calc"><h3>Axial spondyloarthritis — ASDAS-CRP</h3>${calcInputs("asdas")}
-      <div id="out-asdas">${r.asdas}</div>
+      <div aria-live="polite" id="out-asdas">${r.asdas}</div>
       <p class="fx">ASDAS-CRP = 0.12·Back pain + 0.06·Stiffness + 0.11·PtGlobal + 0.07·Peripheral + 0.58·ln(CRP+1); CRP below 2 mg/L is set to 2. Inactive &lt;1.3 · low &lt;2.1 · high ≤3.5 · very high &gt;3.5. A fall of 1.1 or more is a clinically important improvement.</p></div>
   </div>
   <h2>Where these are used</h2>
@@ -1887,13 +2416,349 @@ $view.addEventListener("click", e => {
 $view.addEventListener("input", e => {
   const f = e.target.closest("[data-calc]");
   if (!f) return;
-  const k = f.dataset.calc, fd = CALC_FIELDS.rheum.concat(CALC_FIELDS.asdas).find(x => x[0] === k);
-  let v = parseFloat(f.value);
-  if (isNaN(v)) v = fd[3];
-  calcVal[k] = Math.min(fd[4], Math.max(fd[3], v));
+  calcVal[f.dataset.calc] = f.value;
+  if(example) $("#calc-mode").textContent="Edited example · clear all before entering your own values";
+  f.setAttribute("aria-invalid",String(!f.validity.valid));
   const r = calcResults();
   for (const id of ["das", "cdai", "asdas"]) { const o = document.getElementById("out-" + id); if (o) o.innerHTML = r[id]; }
 });
+</script>
+<script>
+// RheumAtlas teaching views. All interactions stay in this browser.
+const topics = [
+ ["immunity","How autoimmunity develops","Trace B cells, tolerance and inflammation from healthy tissue to a swollen joint.","#08796b"],
+ ["visual","Visual atlas","Compare joint anatomy, clinical signs, scans and crystals.","#335eae"],
+ ["cases","Clinical cases","Work through a presentation, reveal findings and test your reasoning.","#984620"],
+ ["compare","Compare conditions","Read two or three chapters side by side.","#80559f"],
+ ["medications","Treatment targets","Compare drug targets, routes and safety checks.","#08796b"],
+ ["labpractice","Lab simulator","Explore different test results in fictional patients.","#335eae"],
+ ["research","Future of rheumatology","Read the evidence behind immune therapies and prevention trials.","#80559f"],
+ ["living","Living well","Build a checklist for the next appointment.","#984620"],
+ ["emergencies","Urgent warning signs","Recognize symptoms that need immediate assessment.","#b42c36"]
+];
+const link=(id,name)=>`<a href="#${id}">${esc(name)}</a>`;
+const learnLinks=cur=>topics.slice(0,-1).map(([id,n])=>`<a href="#${id}" class="${cur===id?"on":""}">${n}</a>`).join("");
+const sources=keys=>`<details class="reading"><summary>Sources and further reading</summary>${refList(citations(keys))}</details>`;
+const jump=(k,n)=>`<a class="out" href="${SOURCES[k][1]}" target="_blank" rel="noopener noreferrer">${esc(n)} ↗</a>`;
+const links=items=>`<div class="routes">${items.map(([id,name])=>link(id,name)).join("")}</div>`;
+function frame(id,body){
+ const [,title,intro]=topics.find(t=>t[0]===id);
+ return `<section class="academy"><div class="crumbs">${link("home","Home")} › ${link("learn","Learning center")}</div><h1>${title}</h1><p class="lede">${intro}</p>${body}${links([["learn","All learning tools"],["emergencies","Urgent warning signs"]])}${DISC}</section>`;
+}
+const cards=arr=>`<div class="modules">${arr.map(([id,n,desc,color])=>`<a href="#${id}" style="--theme:${color}"><b>${n} <span>↗</span></b>${desc}</a>`).join("")}</div>`;
+const learningStrip=()=>`<h2>Learning center ${NEWB}</h2>${cards(topics.slice(0,3))}<a class="launch" href="#learn">All learning tools and 19 new chapters →</a>`;
+function vLearn(){
+ return `<section class="academy"><div class="crumbs">${link("home","Home")} › Explore</div>
+ <div class="cover"><div><small>RHEUMATLAS &nbsp; / &nbsp; LEARN</small><h1>Learning center</h1><p>Start with a joint, follow an immune signal or work through a patient case. Each guide links back to the clinical chapters.</p><a href="#visual">Explore the visual atlas →</a></div>${jointSVG(1,true)}</div>
+ <h2>Choose a learning tool</h2>${cards(topics)}
+ <h2>New chapters ${NEWB}</h2><p>Added December 25, 2026 · Each guide includes warning signs, look-alikes and sources. Use the star to build a personal reading list.</p>
+ ${AREAS.map(a=>{const ds=chapters.filter(d=>d.area===a);return ds.length?`<h3>${a.name}</h3>${links(ds.map(d=>[d.id,d.name]))}`:""}).join("")}
+ ${links([["saved","My saved chapters"],["updates","See all updates"]])}${DISC}</section>`;
+}
+const urgency=[
+ ["septic","A suddenly hot, painful or swollen joint","Go to an emergency department now for possible joint infection. Fever may be absent and crystals do not exclude infection."],
+ ["gca","New vision loss or a new headache with jaw pain","Sudden vision loss needs emergency care immediately. After age 50, a new headache with jaw pain on chewing or scalp tenderness needs urgent same-day assessment for giant cell arteritis."],
+ ["anca","Blood in a cough or new breathlessness","Coughing blood with breathing trouble can signal bleeding in the lungs. Call emergency services for severe or sudden symptoms. Even small amounts of blood deserve urgent assessment."],
+ ["ssc","Sudden rise in blood pressure in systemic sclerosis","A sharp rise from usual blood pressure, especially with headache or reduced urine, may be a kidney crisis. Seek emergency assessment."],
+ ["aps","Sudden signs of clots","Sudden weakness, speech difficulty, chest pain or severe breathlessness require emergency services. Multiple rapidly affected organs may signal catastrophic antiphospholipid syndrome."],
+ ["sjia","Persistent fever with rapid deterioration","Unusual sleepiness, bruising or confusion with ongoing fever in Still’s disease can signal macrophage activation syndrome or infection. Seek emergency care."],
+ ["dermatomyositis","Weakness affecting breathing or swallowing","Call emergency services for choking, difficulty breathing or inability to swallow safely. Tell responders about muscle disease and current medicines."]
+];
+function vUrgent(){
+ return frame("emergencies",`<div class="card k-red"><h3>Call local emergency services for severe or sudden symptoms.</h3>Do not wait for a symptom match or a routine appointment. This list cannot rule out an emergency.</div>${urgency.map(([id,t,p])=>`<article class="card"><h3>${t}</h3>${p} <br>${link(id,FIND(id).name+" →")}</article>`).join("")}${sources("inj sanjo gca2 bloodsafety renalsafety capsafety ssc2 jdm")}`);
+}
+function warning(){
+ const has=(...keys)=>keys.some(k=>picked.has(k)), ids=[];
+ if(has("red joint","hot joint") || has("fever")&&has("joint swelling","knee swelling","ankle swelling","joint pain","limp"))ids.push(0);
+ if(has("vision loss") || has("headache")&&has("jaw pain","scalp tenderness"))ids.push(1);
+ if(has("cough blood","shortness of breath"))ids.push(2);
+ if(has("high blood pressure")&&has("headache","blood in urine","skin tightening","foamy urine"))ids.push(3);
+ if(has("stroke","chest pain","blood clots"))ids.push(4);
+ if(has("fever")&&has("child","rash"))ids.push(5);
+ if(has("swallowing difficulty") || has("muscle weakness")&&has("shortness of breath"))ids.push(6);
+ return ids.length?`<div id="urgent-match" role="alert" tabindex="-1" class="card k-red"><h3>Check for urgent symptoms now</h3>${list(ids.map(i=>urgency[i][2]))}<b>Match counts do not measure urgency or likelihood.</b> ${link("emergencies","Urgent guide →")}</div>`:"";
+}
+FIND("septic").tags.push("hot joint");
+const fold=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().replace(/anti ccp/g,"anticcp").replace(/\bswollen joints?\b/g,"joint swelling").replace(/\bjoint pains\b/g,"joint pain");
+const index=[];
+function register(id,name,category,body,d=null,rank=0){
+ index.push({d:d||{id,name,area:{name:category}},n:fold(name+" "+(d?.aka||"")),h:fold(body),rank});
+}
+DIS.forEach(d=>register(d.id,d.name,"",[d.tags.join(" "),d.ov,...d.sx,...d.early,...d.dx,...d.red,...d.tx.flat(2),...d.ddx.flat()].join(" "),d));
+topics.forEach(([id,n,t])=>register(id,n,"Learning center",t));
+for(const [id,groups,label] of [["labs",LABS,"Labs & tests"],["drugs",DRUGS,"Drug guide"]]){
+ for(const g of groups)for(const row of g.rows)register(id,row[0],label,row.join(" "),null,1);
+}
+for(const [id,n,t] of [["symptoms","Symptom finder","swollen joints joint swelling joint pain hot knee"],["labs","Labs & tests","antibodies imaging inflammation "+SCREEN.join(" ")],["drugs","Drug guide","vaccines pregnancy breastfeeding "+VACC.join(" ")+PREG.flat().join(" ")],["joints","Joint pattern map",JOINT_REGIONS.map(x=>x.clue).join(" ")],["calculators","Activity calculators","DAS28 SDAI CDAI ASDAS"],["emerging","Emerging therapies","CAR-T CAR Tregs "+EMERGING.map(x=>x.items.join(" ")).join(" ")],["learn","Learning center","new chapters"],["complementary","Complementary care","lifestyle supplements exercise diet"],["updates","What’s new","approvals news"]])register(id,n,"Reference",t);
+function searchAtlas(q){
+ const s=fold(q);
+ if(s.length<2)return [];
+ const words=s.split(" ");
+ return index.flatMap(({d,n,h,rank})=>{
+ if(!ALT_ON&&d.id==="complementary")return [];
+ const r=n===s||n.startsWith(s+" ")?-3:n.includes(s)?-2:d.tags?.some(t=>fold(t)===s)?0:h.includes(s)?1:words.every(w=>(n+" "+h).includes(w))?2:ALT_ON&&d.alt?.some(i=>fold(i.t+" "+i.n).includes(s))?3:9;
+ return r===9?[]:[{d,r,rank}];
+ }).sort((a,b)=>a.r-b.r||a.rank-b.rank).filter((m,i,all)=>all.findIndex(x=>x.d.name===m.d.name&&x.d.id===m.d.id)===i).slice(0,12);
+}
+const relations={ra:["early","sero","pal","dtra","ild"],sle:["ln","csle","dil","uctd"],ssc:["morph","ild"],dermatomyositis:["jdm","poly","ild"],osteoporosis:["giop"],fmf:["traps","mkd"],jia:["csle","jdm","cno"],mctd:["uctd"],cppd:["iron2"],still:["sjia"],psa:["sapho"]};
+function chapterTools(d){
+ const near=relations[d.id]||Object.keys(relations).filter(k=>relations[k].includes(d.id));
+ return links([...near.map(k=>[k,FIND(k).name]),["visual","Visual atlas"],["compare","Compare with…"],["living","Visit checklist"]]).replace('href="#compare"',`href="#compare" data-pair="${d.id}"`);
+}
+const plain=t=>t.replace(/\bMCPs?\b/g,"knuckles at the base of the fingers").replace(/\bPIPs?\b/g,"middle finger joints").replace(/\bDIPs?\b/g,"finger joints near the nails").replace(/\bsynovitis\b/g,"inflammation of the joint lining").replace(/\bDMARDs?\b/g,"disease-modifying medication").replace(/\bdyspnea\b/gi,"shortness of breath").replace(/\bNSAIDs\b/g,"anti-inflammatory pain medicines").replace(/\bILD\b/g,"interstitial lung disease").replace(/\bPFTs\b/g,"lung function tests").replace(/\bHRCT\b/g,"detailed CT scans");
+function foundation(d){
+ const ra=d.id==="ra";
+ return `<section class="foundnote academy"><h2>What’s happening?</h2><p>${ra?"Your immune system inflames the soft lining inside joints. Early treatment can protect movement and reduce damage. Blood tests can be normal even when the joints are inflamed.":esc(plain(d.ov))}</p>
+ <h3>What might I notice?</h3>${list(d.sx.slice(0,3).map(plain))}
+ <div class="card k-red"><h3>When to get help</h3>${list(ra?["A suddenly hot, swollen joint needs immediate assessment even without fever.","Seek emergency care for chest pain, sudden breathing difficulty or new weakness. Get urgent help for a painful red eye."]:d.red.map(plain))}${link("emergencies","See urgent signs →")}</div>
+ <h3>What happens at a visit?</h3><p>${ra?"A clinician checks which joints are swollen and how long stiffness lasts. Several swollen joints or persistent swelling in the hands or feet deserve prompt specialist assessment.":esc(plain(d.dx[0]))}</p>
+ <h3>How is it treated?</h3><p>${ra?"Medicines such as methotrexate can slow the disease. You and your clinician set a goal, check swelling and function regularly, and adjust care if needed. Exercise and hand therapy can help with everyday tasks.":esc(plain(d.tx[0][1][0]))}</p>
+ <h3>Questions to bring</h3>${list(["How will we know whether treatment is helping?","What should I do if symptoms change?","Which tests or follow-up visits do I need?"])}
+ ${links([["living","Prepare for a visit"],["medications","Explore medicines"]])}
+ <button data-depth="clinical">See clinical details and references →</button></section>`;
+}
+
+const anatomy=[
+ ["Healthy joint","Smooth cartilage caps glide across a space containing lubricating fluid. The joint lining is thin.","Thin lining","Cartilage"],
+ ["Rheumatoid arthritis","Inflamed tissue called pannus can damage cartilage and erode bone at the joint margin.","Thick lining","Erosion"],
+ ["Osteoarthritis","Cartilage loss can be uneven. Bone can thicken and form spurs at the edges.","Bone spur","Thin cartilage"],
+ ["Gout","Urate crystals can trigger intense inflammation. A suddenly hot joint still needs immediate evaluation for infection.","Thick lining","Urate crystals"]
+];
+function jointSVG(i,labels){
+ const ra=i===1,oa=i===2,gout=i===3,hot=ra||gout;
+ const bone=`<path fill="#f5e3c8" stroke="#ac795c" stroke-width="1.6" d="M153 -10L148 43C145 71 113 77 112 108Q112 122 126 119Q180 99 234 119${ra?'L231 108L242 110L240 98L249 97':'Q249 122 248 108'}C247 77 214 69 212 43L207 -10Z"/>
+ <path fill="#dec09a" d="M162 -5L158 45Q157 69 139 82Q180 68 221 82Q204 63 202 45L198 -5Z"/>
+ <g stroke="#c1916c" fill="none" opacity=".72">${Array.from({length:8},(_,j)=>`<path d="M${129+j*14} 109 Q${135+j*11} 79 ${160+j*6} 57 M${134+j*13} 85L${142+j*10} 103"/>`).join("")}</g>
+ <path fill="#74c8c6" stroke="#237d86" d="M116 117Q179 95 244 117L239 ${oa?120:131}Q178 ${oa?101:110} 121 131Z"/>`;
+ const marker=(x,y,w,h,t)=>`<g stroke="#194850" fill="#194850"><path d="M${x} ${y}L${w} ${h}H${w>180?347:12}" fill="none"/><circle cx="${x}" cy="${y}" r="3"/><text stroke="none" font-weight="650" font-size="12" x="${w>180?347:12}" y="${h-6}" text-anchor="${w>180?"end":"start"}">${t}</text></g>`;
+ return `<svg role="img" aria-label="${labels?anatomy[i][0]:'Unlabeled'} joint cross section" viewBox="0 0 360 270" class="joint">
+ <rect width="360" height="270" rx="16" fill="#e7f2f2"/>
+ <path d="M148 36C86 73 87 92 86 139S109 210 148 235L212 235C275 194 276 180 275 133S264 72 212 36Z" fill="#b4e0f0" stroke="#749bac" stroke-width="4"/>
+ ${[0,1].map(j=>`<g transform="${j?"translate(360 0) scale(-1 1)":""}"><path d="M141 45C80 93 71 179 141 224Q${hot?91:74} 177 ${hot?149:103} 149Q${hot?164:117} 140 ${hot?128:104} 107Q102 91 141 45" fill="${hot?"#eb8070":"#edb5a8"}" stroke="${hot?"#bd493f":"#b8756a"}" stroke-width="2"/>
+ ${hot?Array.from({length:12},(_,p)=>`<circle cx="${100+p*2.7}" cy="${121+Math.sin(p*2)*10+p*1.6}" r="3" fill="#b43d55"/>`).join(""):""}</g>`).join("")}
+ ${bone}<g transform="translate(0 ${oa?259:270}) scale(1 -1)">${bone}</g>
+ ${oa?'<path d="M113 118Q76 112 116 89M239 140Q273 133 248 165" stroke="#ae7155" fill="#f0d8af" stroke-width="2"/>':""}
+ ${gout?Array.from({length:14},(_,p)=>`<path d="M${151+6*p} 136l${p%2?12:-13} ${p%3?7:-9}" stroke="#8050af" stroke-width="2.2"/>`).join(""):""}
+ ${labels?marker(oa?102:99,oa?108:130,80,63,anatomy[i][2])+marker(ra?239:212,ra?109:gout?135:oa?113:121,251,209,anatomy[i][3]):""}</svg>`;
+}
+
+const photos=[
+ ["photoHand","Rheumatoid hand","Compare the direction of bending at the middle and end finger joints.","Swan-neck deformity involves a hyperextended middle joint and a flexed end joint.","ra"],
+ ["fotoPs","Nail psoriasis","Look for pits and lifting of the nail plate.","Nail changes suggest psoriasis but do not establish arthritis.","psa"],
+ ["fotoLE","Cutaneous lupus","Compare distribution, scale and color across the gallery.","Look for texture, scarring and pigment changes across skin tones.","sle"],
+ ["fotoDM","Dermatomyositis","Compare knuckles with the skin between them.","Gottron papules appear over joint surfaces. Also look for eyelid discoloration.","dermatomyositis"],
+ ["fotoRay","Raynaud phenomenon","Which digits have a sharp boundary between colors?","Transient color change can follow cold exposure. Persistent pain or tissue damage needs urgent review.","raynaud"],
+ ["fotoV","Small-vessel vasculitis","Find clusters of purple spots.","Raised purpura is a clue. A photograph cannot establish cause or organ involvement.","igav"],
+ ["fotoSSC","Systemic sclerosis","Examine the skin at the base of the nails.","Disorganized vessels can prompt formal capillary examination.","ssc"],
+ ["fotoG","Gouty tophi","Look for pale nodules near joints.","Tophi are deposits of urate. A hot joint still needs assessment for infection.","gout"],
+ ["fotoRA","Rheumatoid nodules","Locate the lump relative to the joint.","A nodule can resemble a tophus. Context and sometimes sampling distinguish them.","ra"]
+];
+const scans=[
+ ["xray","X-ray · RA and osteoarthritis","Compare bone edges, narrowing and which joints are spared.","Marginal erosions suggest inflammatory damage. Spurs and uneven narrowing suggest osteoarthritis.","oa"],
+ ["us","Ultrasound · joint inflammation","Compare gray-scale and Doppler views.","Thick lining with Doppler flow can suggest active inflammation. Fluid alone is less specific.","ra"],
+ ["mri","MRI · sacroiliac joints","Find bright marrow changes in fluid-sensitive sequences.","Bone marrow edema can also reflect mechanical stress. Distribution and clinical context matter.","axspa"],
+ ["ct","Chest CT · fibrosis","Compare peripheral lines, distorted airways and clustered cystic spaces.","Patterns help classify lung damage but cannot identify an autoimmune cause alone.","ild"],
+ ["crys","Microscopy · crystals","Compare long thin needles with shorter rods and rhomboids.","Urate is usually needle-shaped and negatively birefringent. CPP is often rhomboid and weakly positive.","cppd"],
+ ["nail","Nailfold capillaroscopy","Compare orderly loops with enlarged loops and gaps.","Loss and enlargement can support a scleroderma pattern. Interpret with history and exam.","ssc"]
+];
+let visualTab=0,joints=[0,1],labelOn=true;
+function options(items,v){return items.map(([id,t])=>`<option value="${id}" ${String(v)===String(id)?"selected":""}>${esc(t)}</option>`).join("")}
+const tabs=(key,items,sel)=>`<div class="actions">${items.map((t,i)=>`<button class="pill" data-mode="${key}" data-value="${i}" aria-pressed="${sel===i}">${t}</button>`).join("")}</div>`;
+function visualBody(){
+ if(visualTab===0)return `<div class="actions"><button class="pill" data-labels>${labelOn?"Hide":"Show"} annotations</button><small>Original teaching diagrams · simplified, not to scale</small></div><div class="duo">${joints.map((i,j)=>`<div class="card"><label>${j?"Right":"Left"} joint<select data-joint="${j}">${options(anatomy.map(([n],k)=>[k,n]),i)}</select></label>${jointSVG(i,labelOn)}<p>${anatomy[i][1]}</p>${link(["joints","ra","oa","gout"][i],"Read the guide →")}</div>`).join("")}</div>${sources("xray us crys sanjo")}`;
+ return `<p>Open a specialist collection in a new tab. Inspect the original images first, then reveal the teaching point here. Some photographs show disease in detail.</p><div class="duo">${(visualTab===1?photos:scans).map(([key,name,cue,note,id])=>`<article class="card"><small>${new URL(SOURCES[key][1]).hostname.replace("www.","")}</small><h3>${name}</h3><p>${cue}</p>${jump(key,"View published images")}<details><summary>Reveal teaching point</summary>${note}<p>${link(id,FIND(id).name)}</p></details></article>`).join("")}</div>`;
+}
+function vVisual(){return frame("visual",tabs("visual",["Joint anatomy","Clinical photographs","Imaging & microscopy"],visualTab)+visualBody()+links([["cases","Test your visual reasoning"],["joints","Joint pattern map"]]))}
+const immune=[
+ ["Normal defense","Established biology","Innate cells react quickly to damage and infection. Adaptive B and T cells recognize particular targets. Some persist as memory cells.","B cells can become antibody-secreting plasma cells. T cells can help coordinate this response or restrain it.","tol bcell"],
+ ["B-cell tolerance","Established biology","A new B cell assembles its own receptor. It can accidentally bind a person’s own tissue. Older B cells do not teach it which target to choose.","In marrow, strongly self-reactive cells can change their receptor, become unresponsive or die. Additional checks outside marrow restrict survival. These checks are imperfect even in healthy people.","tol bcell"],
+ ["When tolerance fails","Supported mechanism","A self-reactive cell needs the right conditions to thrive. Survival signals such as BAFF and help from T cells can support cells that would otherwise be silenced.","In germinal centers, mutations refine antibody binding and can introduce new self-reactivity. Selection matters again. Persistent plasma cells and memory cells can sustain a response.","bcell tol"],
+ ["T cells and Tregs","Established biology","Helper T cells signal to B cells and surrounding tissue. Th17 cells can release IL-17. Regulatory T cells help limit immune activation.","FOXP3 helps maintain the regulatory program. The balance differs between blood and joint tissue. Expanding Tregs does not guarantee restored tolerance.","rarev treg il2"],
+ ["Genes and exposures","Risk association","Certain HLA variants affect which protein fragments are shown to immune cells. Smoking is a modifiable risk factor for some antibody-positive forms of RA.","One model links airway inflammation to modified proteins. Genes, exposures and time can interact. A risk factor cannot explain why one person became ill.","gut rarev"],
+ ["Microbiome","Under investigation","Researchers compare microbes and immune responses in the mouth, lungs and gut before and after arthritis develops.","Inflammation, diet and medicines can change microbial populations. An association does not establish the direction of cause. No single microbial test identifies the cause of an individual’s RA.","gut"],
+ ["Autoantibodies","Established markers","In RA, anti-CCP tests detect antibodies to proteins containing citrulline, a modified amino acid. Rheumatoid factor recognizes part of another antibody.","ANA recognizes nuclear material. Anti-dsDNA is more closely associated with lupus. Antibodies can precede illness, occur without it or be absent despite active arthritis.","bcell early ln"],
+ ["Inflamed joint","Supported mechanism","Immune cells release signals including TNF and IL-6. The lining swells, and joint fibroblasts can sustain inflammation by attracting more immune cells.","Inflamed tissue can damage cartilage. Osteoclasts remove bone and can create erosions. Fibroblasts and immune cells can reinforce one another even when the initial trigger is unclear.","rarev med"],
+ ["Epigenetics","Under investigation","DNA methylation and changes to histones alter how easily cells use particular genes. The DNA sequence itself can stay the same.","Differences have been observed in immune cells and joint fibroblasts. Some may be consequences of inflammation. Laboratory effects do not establish that a supplement reverses RA.","epig"],
+ ["Immunometabolism","Under investigation","Immune cells change their use of glucose, fats and other fuels as their jobs change. Mitochondria supply energy and participate in signaling.","Low oxygen and nutrient competition in an inflamed joint affect different cell types differently. This work does not establish a restrictive diet as treatment.","immune"],
+ ["Can immunity reset?","Early clinical evidence","CD19 CAR-T cells can deplete many B cells, including memory cells. New B cells may return while disease remains quieter. Long-lived plasma cells can escape some B-cell targets.","Genetic susceptibility, tissue signals and tolerance checkpoints can persist. Relapse is possible. CAR-Tregs aim to suppress a response at a particular site. The evidence differs by disease.","cart bcell2 treg"]
+];
+let step=0;
+function vImmune(){
+ const [name,level,text,why,refs]=immune[step];
+ return frame("immunity",`<p>Follow one possible path to rheumatoid arthritis. These processes overlap and the sequence varies between people.</p><div class="course"><div class="steps">${immune.map(([n],i)=>`<button data-mode="immune" data-value="${i}" aria-pressed="${step===i}"><small>${String(i+1).padStart(2,"0")}</small> ${n}</button>`).join("")}</div><article class="card" id="lesson"><small>${step+1} / ${immune.length} &nbsp; · &nbsp; ${level}</small><h2>${name}</h2>${step===7?jointSVG(1,true):""}<p>${text}</p><h3>Look closer</h3><p>${why}</p>${sources(refs)}<div class="actions">${step?`<button class="pill" data-mode="immune" data-value="${step-1}">← Back</button>`:""}${step<immune.length-1?`<button class="pill" data-mode="immune" data-value="${step+1}">Next · ${immune[step+1][0]} →</button>`:link("research","Read the trial results →")}</div></article></div>${links([["medications","Where medicines act"],["early","Early RA"],["research","Immune restoration trials"]])}`)
+}
+
+const studies=[
+ ["CD19 CAR-T","Early studies","15 people with severe lupus, myositis or systemic sclerosis · no control group","Median 15 months","The eight lupus patients met remission criteria. Myositis and sclerosis outcomes used different measures. All stopped immunosuppressive therapy in this series.","Cytokine release syndrome was common. Specialist monitoring for neurologic effects and infection is essential. These results cannot predict an RA outcome or establish cure.","cart bcell2"],
+ ["CAR-Tregs · REGULATE-RA","Early studies","Phase 1 interim report · 6 people with refractory RA · no control group","Week 4 snapshot","Joint counts improved in some participants. These engineered regulatory cells aim to calm inflammation locally.","No dose-limiting toxicity in this initial report. Six people cannot establish long-term safety or reliable benefit.","treg"],
+ ["Low-dose IL-2","Controlled trials","Phase 2 RA · 17 versus 23 in the per-protocol analysis · both groups took methotrexate","12 and 24 weeks","At 12 weeks 70.6% versus 43.5% met ACR20. The single comparison was inconclusive (p = 0.081). The difference across visits was significant (p = 0.014).","Small study. Participants who did not complete the protocol are excluded from these figures. Rare harms remain uncertain.","il2"],
+ ["Abatacept · APIPPRA and ALTO","Prevention","Phase 2b · 213 people at high risk of RA · placebo control","24 months, then an extension in 143 participants","RA developed in 25% versus 37% by two years. A delay remained measurable at four years but the difference shrank. Broader autoantibody profiles may help future risk assessment.","Prevention remains experimental. Exposure to an immune treatment carries risk, including infection. These selected participants do not represent everyone with positive antibodies.","early risk2"],
+ ["Antigen-specific tolerance · Rheumavax","Early studies","Phase 1 · 18 treated, 16 controls · selected RA patients","One-month clinical signal","Modified dendritic cells were used to explore tolerance to selected proteins. Researchers measured immune changes and early disease activity.","Short-term tolerability in a selected population does not establish durable benefit or broader safety.","toler"],
+ ["Bispecific antibodies · blinatumomab","Early studies","6 people with treatment-resistant RA · compassionate use without a control group","Initial case series","B-cell depletion and improvement in disease activity were observed. This approach recruits existing T cells.","Brief fever occurred. Small uncontrolled reports cannot quantify uncommon or delayed toxicity.","bis"],
+ ["Plasma cells · daratumumab","Early studies","2 severe lupus cases · no comparator","Case follow-up with subsequent belimumab","CD38 targeting reduced long-lived plasma cells and both patients improved.","Additional treatment makes attribution difficult. Two cases cannot establish safety or typical response.","trial"],
+ ["FcRn blockade · nipocalimab","Controlled trials","Phase 2 · 53 participants with RA · 33 active, 20 placebo","12 weeks","Antibody levels fell, but the primary RA disease activity comparison did not reach statistical significance.","Three participants had serious adverse events. An event during treatment does not by itself establish causation.","fcrn"],
+ ["Vagus nerve stimulation · SetPoint","US approval","RESET-RA · 242 enrolled · sham control · figures below are for a subgroup of 124 with prior TNF inhibitor failure or intolerance","3 months","In that subgroup 41.8% versus 17.5% met ACR20. FDA approval covers selected adults with moderate to severe RA after inadequate response or intolerance to a biologic or targeted synthetic DMARD.","Implantation and stimulation have risks. Review the current device label with a specialist. Subgroup results are less definitive than full trial results.","vagus setpoint2"]
+];
+let studyFilter=0;
+const filters=["All","Early studies","Controlled trials","Prevention","US approval"];
+function vResearch(){
+ return frame("research",`<div class="card"><b>How to read these studies</b><p>These are selected studies, not a live registry. Only the device card describes US approval for the use shown. ACR20 measures improvement in several arthritis measures. It does not mean remission. Avoid ranking treatments across different studies.</p>${link("emerging","Emerging therapies and safety updates →")}</div>${tabs("study",filters,studyFilter)}
+ <div class="duo">${studies.filter(x=>!studyFilter||x[1]===filters[studyFilter]).map(([n,g,design,period,result,limits,refs])=>`<article class="card"><small>${g}</small><h3>${n}</h3><p>${design}</p><b>${period}</b><p>${result}</p><details><summary>Safety and limitations</summary>${limits}</details>${sources(refs)}</article>`).join("")}</div><h2>Related research questions</h2>${links([["immunity","Microbiome and epigenetics"],["dtra","What explains persistent pain?"],["early","Who is at risk?"],["ra","Clinical trials in RA"]])}`)
+}
+const meds=[
+ ["Methotrexate","Several immune pathways","Weekly tablet or injection","RA and psoriatic arthritis","Daily dosing errors can be fatal. Check blood counts, liver, kidneys and pregnancy plans."],
+ ["Rituximab","CD20 on many B cells","IV infusion","Selected RA and vasculitis","Check hepatitis B, immunoglobulins, infection risk and vaccine timing."],
+ ["Abatacept","CD80/86 · reduces T-cell costimulation","Injection or IV infusion","RA and psoriatic arthritis","Screen for infections and review vaccination plans."],
+ ["Adalimumab","TNF · inflammatory signal","Injection","RA, psoriatic arthritis and axial disease","Assess TB, hepatitis B, infection and heart failure history."],
+ ["Tocilizumab","IL-6 receptor","Injection or IV infusion","RA and giant cell arteritis","Monitor blood counts, liver and lipids. Infection can occur with low CRP."],
+ ["Upadacitinib","JAK signaling inside cells","Tablet","Selected RA, psoriatic and axial disease","US boxed warnings include infection, death, cancer, cardiovascular events and clots. Check risks, labs and shingles vaccination."],
+ ["Belimumab","BAFF · B-cell survival signal","Injection or IV infusion","Lupus including lupus nephritis","Discuss infections, mood changes and infusion or injection reactions."],
+ ["Secukinumab","IL-17A · inflammatory signal","Injection or IV infusion for selected indications","Psoriatic and axial disease","Review infections, yeast infections and inflammatory bowel disease."],
+ ["Hydroxychloroquine","Immune signaling inside cells","Tablet","Lupus and selected RA","Discuss retinal screening, weight-based dosing and kidney function."]
+];
+let pair=["ra","oa",""],medPair=[1,2];
+function vCompare(drugs=false){
+ const choices=drugs?meds.map(([n],i)=>[i,n]):DIS.map(d=>[d.id,d.name]).sort((a,b)=>a[1].localeCompare(b[1]));
+ const selected=drugs?medPair:pair;
+ return frame(drugs?"medications":"compare",`${drugs?targetMap():""}<div class="selectors">${selected.map((id,i)=>`<label>${drugs?"Medicine":"Condition"} ${i+1} <select data-select="${i}">${options([...(i===2?[["","Optional third condition"]]:[]),...choices.filter(([k])=>k===id||!selected.includes(k))],id)}</select></label>`).join("")}</div>
+ <div class="duo ${selected[2]?"three":""}">${selected.filter(x=>x!=="").map(id=>{
+ if(drugs){const [name,target,route,use,warn]=meds[id];return `<article class="card"><h3>${name}</h3><h4>Action</h4>${target}<h4>How it is given</h4>${route}<h4>Selected uses</h4>${use}<h4>Safety discussion</h4>${warn}</article>`}
+ const d=FIND(id);
+ return `<article class="card"><h3>${link(id,d.name)}</h3><p>${d.ov}</p><h4>What stands out</h4>${list(d.sx.slice(0,3))}<h4>Assessment</h4>${d.dx[0]}<h4>Warning signs</h4>${list(d.red)}<h4>Care</h4>${d.tx[0][1][0]}<p>${link(id,"Full guide →")}</p></article>`;
+ }).join("")}</div>${drugs?`<p>These are selected uses and precautions. Response time depends on the disease and the goal. Set a review date with your clinician. Do not combine or switch drugs based on this tool.</p>${sources("drugs2 med safety2 hcq vacc")}${links([["drugs","Full drug guide"],["research","CAR-T and CAR-Treg"]])}`:""}`)
+}
+const cases=[
+ ["Stiff hands","A 46-year-old has had stiff, painful fingers for eight weeks. Stiffness lasts more than an hour each morning.","Several knuckles are softly swollen on both hands. Rheumatoid factor and anti-CCP are negative. CRP is normal.","What should happen next?",["Wait until the antibodies become positive","Arrange urgent rheumatology referral","Assume osteoarthritis"],1,"Persistent small-joint swelling needs timely specialist assessment. Negative tests cannot exclude RA. The examination matters more than any isolated result.","sero"],
+ ["A hot knee","An older adult on immune therapy has a hot, swollen knee that became painful overnight.","There is no fever. Fluid contains calcium pyrophosphate crystals.","What takes priority?",["Urgent evaluation for infection, including fluid culture","Wait for a fever","Treat as crystals alone"],0,"Crystal arthritis can coexist with septic arthritis. The absence of fever cannot exclude joint infection. Seek emergency care.","septic"],
+ ["A new headache","A 72-year-old develops scalp soreness and pain while chewing.","Vision in one eye suddenly darkens, then improves.","What is the safest next step?",["Routine vision check","Wait for another episode","Emergency assessment now"],2,"Transient vision loss may precede permanent loss in giant cell arteritis. Other time-critical causes also need evaluation.","gca"],
+ ["Quiet lupus","A person with lupus feels well at a routine visit.","Repeated urine tests show new protein. Blood pressure has risen.","What matters most?",["Wait for kidney pain","Promptly quantify urine protein and check kidney function","Repeat ANA only"],1,"Kidney inflammation can be silent. Protein, blood pressure and kidney function help determine whether kidney specialist review and biopsy are needed.","ln"],
+ ["Read the diagram","Study this simplified joint section. Focus on the lining and bone margin.","A thick red lining extends into the joint and the bone margin has an irregular defect.","Which process is illustrated?",["Inflammatory pannus and erosion","Isolated bone spur","Normal cartilage"],0,"The inflamed lining and marginal erosion illustrate an RA pattern. A drawing cannot diagnose an individual.","ra"],
+ ["Crystal clue","A joint sample contains long, narrow crystals.","The crystals show strong negative birefringence on compensated polarized microscopy.","Which material fits best?",["Calcium pyrophosphate","Monosodium urate","Neither"],1,"Urate often appears as negatively birefringent needles. CPP crystals are more often weakly positive and rhomboid. Infection still needs consideration.","gout"]
+];
+let caseNo=0,revealed=false,answers={};
+function vCases(){
+ const [n,story,exam,q,opts,correct,reason,id]=cases[caseNo],choice=answers[caseNo];
+ const count=Object.keys(answers).length;
+ return frame("cases",`<small>Fictional cases · ${count} of ${cases.length} completed · ${cases.filter((c,i)=>answers[i]===c[5]).length} correct</small>${tabs("case",cases.map(c=>c[0]),caseNo)}
+ <article class="card"><h2>${n}</h2><p>${story}</p>${caseNo===4?jointSVG(1,choice!=null):""}
+ ${revealed||choice!=null?`<div class="finding">${exam}</div><h3>${q}</h3>${opts.map((t,i)=>`<button class="answer" data-answer="${i}" ${choice!=null?"disabled":""}>${choice===i?"Your choice · ":""}${t}</button>`).join("")}`:'<button class="pill" data-reveal>Reveal findings →</button>'}
+ ${choice!=null?`<div role="status"><h3>${choice===correct?"Correct":"Best answer · "+opts[correct]}</h3><p>${reason}</p>${link(id,"Read the related chapter →")}</div><div class="actions"><button class="pill" data-mode="case" data-value="${(caseNo+1)%cases.length}">Next case →</button><button class="pill" data-reset>Restart quiz</button></div>`:""}</article>`)
+}
+let labs=[0,0,0];
+const labChoices=[
+ ["Joint examination",["Pain without visible swelling","Persistent swelling in multiple knuckles","A newly hot, swollen knee"]],
+ ["Anti-CCP",["Negative","Positive"]],["CRP",["Within reference range","Raised"]]
+];
+function vPractice(){
+ const [sw,ab,crp]=labs;
+ return frame("labpractice",`<p>Change one finding at a time. These hypothetical combinations illustrate test limitations. They cannot diagnose a person.</p>
+ <div class="selectors">${labChoices.map(([l,v],i)=>`<label>${l}<select data-lab="${i}">${options(v.map((n,k)=>[k,n]),labs[i])}</select></label>`).join("")}</div>
+ <article class="card ${sw===2?"k-red":""}" aria-live="polite"><h3>${["Consider the whole pattern","Urgent rheumatology referral","Immediate assessment for joint infection"][sw]}</h3><p>${["Ask about duration, function, morning stiffness and changes over time. A clinician can check for subtle inflammation.","Suspected persistent inflammation in several small joints warrants referral without waiting for tests.","A new hot knee needs emergency assessment, often including sampling the joint fluid. Neither test here can exclude infection."][sw]}</p>
+ <p>${ab?"Anti-CCP positivity supports RA in context and can precede disease. It cannot establish a diagnosis on its own.":"Negative anti-CCP cannot rule out inflammatory arthritis."}</p><p>${crp?"Raised CRP can occur with inflammation or infection. It cannot identify a specific cause.":"Normal CRP can occur with active disease. Some medicines also suppress CRP."}</p></article>${sources("sanjo nice sero early")}${links([["labs","All laboratory tests"],["cases","Practice cases"]])}`)
+}
+const living=[
+ ["Flares and pain","Write down which joints swell, how long stiffness lasts and what tasks become difficult. Ask for a flare plan and warning signs that require urgent help."],
+ ["Fatigue, sleep and mood","Describe sleep quality, fatigue and changes in mood. Ask whether pain, anemia, medicines or sleep problems need assessment."],
+ ["Movement and daily tasks","Ask a therapist about strength and mobility, pacing, grip aids and adjustments for work or school."],
+ ["Medication and infections","Bring a list of medicines and supplements. Ask about vaccines, monitoring and who to call for fever or infection."],
+ ["Pregnancy and family planning","Discuss medicines, disease control, breastfeeding and infant vaccines before conception when possible."],
+ ["Surgery and travel","Coordinate medication timing with the surgeon and rheumatologist. Check travel vaccines, refrigeration, supply and insurance before departure."],
+ ["Treatment goals","Pick one activity you want to regain. Agree how progress will be measured and when to review the plan."]
+];
+const checkedItems=new Set();
+function vLiving(){
+ return frame("living",`<p>Tick the topics you want to discuss. Selections last until you reload the page. No personal details are needed.</p>
+ ${living.map(([name,note],i)=>`<label class="card check"><input type="checkbox" data-plan="${i}" ${checkedItems.has(i)?"checked":""}><span><b>${name}</b><br>${note}</span></label>`).join("")}
+ <div class="actions"><strong id="plan-count">${checkedItems.size} selected</strong><button class="pill" data-print>Print selected topics</button><button class="pill" data-clearplan>Reset checklist</button></div>${sources("living raexercise vacc")}${links([["emergencies","Warning signs"],["drugs","Pregnancy and vaccines"],["complementary","Lifestyle evidence"]])}`)
+}
+
+const learningViews={learn:vLearn,emergencies:vUrgent,visual:vVisual,immunity:vImmune,compare:()=>vCompare(),medications:()=>vCompare(true),cases:vCases,research:vResearch,labpractice:vPractice,living:vLiving};
+for(const [id,data] of Object.entries({immunity:immune,research:studies,visual:[...photos,...scans],cases,living,medications:meds,emergencies:urgency})){
+ register(id,topics.find(t=>t[0]===id)[1],"Learning center",data.flat(3).join(" "));
+}
+function refreshLearning(b){
+ const selector=["joint","lab","select","mode","fill","labels","answer","reveal","clearplan","reset"].find(key=>key in b.dataset);
+ render(true);
+ if(selector){
+ const focus=selector==="mode"?$view.querySelector('[data-mode="'+b.dataset.mode+'"][aria-pressed=true]'):$view.querySelector('[data-'+selector+'="'+b.dataset[selector]+'"]');
+ (focus||$view.querySelector(".answer:not(:disabled)"))?.focus({preventScroll:true});
+ }
+}
+$view.addEventListener("click",e=>{
+ const b=e.target.closest("button,a");
+ if(!b)return;
+ const d=b.dataset,i=Number(d.value);
+ if(d.pair){pair=[d.pair,d.pair==="oa"?"ra":"oa",""];return}
+ if(d.fill){
+ example=d.fill==="example";
+ for(const k in calcVal)calcVal[k]=example?CALC_DEF[k]:"";
+ }else if(d.mode==="case"){caseNo=i;revealed=false}
+ else if(d.mode==="immune")step=i;
+ else if(d.mode==="study")studyFilter=i;
+ else if(d.mode==="visual")visualTab=i;
+ else if("labels" in d)labelOn=!labelOn;
+ else if("answer" in d)answers[caseNo]=+d.answer;
+ else if("reveal" in d)revealed=true;
+ else if("reset" in d){answers={};caseNo=0;revealed=false}
+ else if("clearplan" in d)checkedItems.clear();
+ else if("print" in d){if(checkedItems.size)window.print();else $("#plan-count").textContent="Select a topic to print";return}
+ else return;
+ refreshLearning(b);
+ if(d.mode==="immune"&&innerWidth<720)$("#lesson").scrollIntoView({block:"start"});
+ if("answer" in d)$view.querySelector('[role="status"]').scrollIntoView({block:"nearest"});
+});
+$view.addEventListener("change",e=>{
+ const b=e.target,d=b.dataset;
+ if("joint" in d)joints[d.joint]=+b.value;
+ else if("lab" in d)labs[d.lab]=+b.value;
+ else if("select" in d){if(location.hash==="#medications")medPair[d.select]=+b.value;else pair[d.select]=b.value}
+ else if("plan" in d){b.checked?checkedItems.add(+d.plan):checkedItems.delete(+d.plan);$("#plan-count").textContent=checkedItems.size+" selected";return}
+ else return;
+ refreshLearning(b);
+});
+
+// Search opens the specific row, including when the reader is already on its page.
+function openResult(a) {
+ const key=a.getAttribute("href"),label=a.querySelector("b").textContent;
+ if(location.hash!==key)location.hash=key;
+ render(false);
+ if(["#labs","#drugs"].includes(key)){
+ const row=Array.from($view.querySelectorAll(".ddrow .nm")).find(el=>el.textContent===label)?.parentElement;
+ if(row){row.classList.add("targetRow"); row.tabIndex=-1; row.focus({preventScroll:true});row.scrollIntoView({block:"center"})}
+ }
+}
+for(const [region,ids] of Object.entries({hands:["pal","early","sero","rs3pe","iron2"],spine:["giop","cno"],girdle:["jdm","poly"],skin:["morph","dil","csle"],systemic:["traps","mkd","uctd","sapho"]})){
+ const r=JOINT_REGIONS.find(x=>x.id===region);
+ for(const id of ids)r.conds.push([id,FIND(id).early[0]]);
+}
+function targetMap(){
+ return `<details class="card" open><summary>Follow an immune signal · choose a target</summary>
+ <div class="pathway">${[["B-cell survival",6,"BAFF"],["B cells",1,"CD20"],["T-cell activation",2,"CD80/86"],["Inflammatory signals",3,"TNF"],["Signal reception",4,"IL-6 receptor"],["Inside a cell",5,"JAK"]].map(([t,id,n])=>`<button data-target="${id}" aria-pressed="${medPair[0]===id}"><small>${t}</small><b>${n}</b>${meds[id][0]}</button>`).join("")}</div>
+ <small>These targets act in overlapping pathways. Select one to change the first medicine below.</small></details>`;
+}
+$view.addEventListener("click",e=>{
+ const el=e.target.closest("[data-target]");if(!el)return;
+ const id=Number(el.dataset.target);
+ medPair=[id,medPair[1]===id?medPair[0]:medPair[1]];render(true);
+ $view.querySelector('[data-target="'+id+'"]').focus({preventScroll:true});
+});
+
+function visualCompanion(d){
+ const mode=({ra:1,early:1,sero:1,dtra:1,oa:2,gout:3})[d.id];
+ const refs=[...photos,...scans].filter(r=>r[4]===d.id);
+ if(!mode&&!refs.length)return "";
+ return `<details class="card academy companion"><summary>${mode?"See inside the joint":"Explore clinical images"} ${NEWB}</summary>
+ ${mode?`<div class="duo">${[0,mode].map(i=>`<div><h3>${anatomy[i][0]}</h3>${jointSVG(i,true)}${anatomy[i][1]}</div>`).join("")}</div><small>Simplified diagrams. Early arthritis can appear without visible erosions.</small>`:""}
+ ${refs.map(([k,n,t])=>`<p>${jump(k,n)} · ${t}</p>`).join("")}${link("visual","Full visual atlas →")}</details>`;
+}
+function timeline(){
+ return `<details class="card academy companion"><summary>How RA can change over time</summary>
+ <p>One possible course. Some people never progress to the next stage. Others first notice symptoms after inflammation has begun.</p>
+ ${[["01","Immune changes","Autoantibodies may appear before any symptoms. Some people with RA never test positive.","immunity"],["02","Symptoms without clear swelling","Changes in morning stiffness or grip can prompt a joint examination. Track which joints hurt and when.","early"],["03","Persistent inflammation","Persistent swelling in several joints or small hand or foot joints needs urgent referral even with negative tests.","sero"],["04","Treatment and review","The care team tracks activity and function and adjusts treatment toward low activity or remission.","calculators"],["05","Longer-term follow-up","Flares can recur. When pain persists, review inflammation, structural damage, fatigue and other sources of pain.","dtra"]].map(([n,title,note,id])=>`<p class="phase"><b>${n} &nbsp; ${link(id,title)}</b><br>${note}</p>`).join("")}
+ ${sources("nice early risk2 dtra")}</details>`;
+}
+</script>
+<script>
 applyDepth();
 updateSavedLink();
 applyAlt();
